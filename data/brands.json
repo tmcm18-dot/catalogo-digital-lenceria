@@ -1,0 +1,28 @@
+[
+  {
+    "id": "kaury",
+    "nameOriginal": [
+      "Kaury",
+      "CAURI"
+    ],
+    "nameNormalized": "kaury",
+    "aliases": [
+      "kaury",
+      "cauri"
+    ],
+    "categoryHints": [
+      "corseteria"
+    ]
+  },
+  {
+    "id": "avril-morena",
+    "nameOriginal": [
+      "Avril Morena"
+    ],
+    "nameNormalized": "avril-morena",
+    "aliases": [],
+    "categoryHints": [
+      "corseteria"
+    ]
+  }
+]

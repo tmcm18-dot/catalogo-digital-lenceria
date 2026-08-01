@@ -1,0 +1,149 @@
+[
+  {
+    "reason": "ambiguous",
+    "catalog": {
+      "brandOriginal": "Kaury",
+      "codeOriginal": "101",
+      "description": "Pack x3 Cola less regulable de microfibra lisa y estampada",
+      "sizes": [
+        "Único"
+      ],
+      "colors": [
+        "Wild flower",
+        "Blanco",
+        "Negro. PACK X3"
+      ],
+      "catalogPage": 13,
+      "pdfPage": 13,
+      "raw": "101 Pack x3 Cola less regulable de microfibra lisa y estampada. T: único. C: Wild flower - Blanco - Negro. PACK X3"
+    },
+    "priceHits": [
+      {
+        "brandOriginal": "CHILL OUT",
+        "brandNormalized": "chill-out",
+        "codeOriginal": "CHILL OUT 101",
+        "codeNormalized": "101",
+        "name": "CHILL OUT 101",
+        "costWithoutTax": 24794,
+        "priceSource": "Lista Besol 29062026"
+      },
+      {
+        "brandOriginal": "MAXIMA",
+        "brandNormalized": "maxima",
+        "codeOriginal": "MAXIMA 101",
+        "codeNormalized": "101",
+        "name": "MAXIMA 101",
+        "costWithoutTax": 6573,
+        "priceSource": "Lista Besol 29062026"
+      }
+    ]
+  },
+  {
+    "reason": "ambiguous",
+    "catalog": {
+      "brandOriginal": "Kaury",
+      "codeOriginal": "150",
+      "description": "Pack x3 Cola less de algodón y puntilla",
+      "sizes": [
+        "Único"
+      ],
+      "colors": [
+        "Blanco",
+        "Negro",
+        "Rosa vintage"
+      ],
+      "catalogPage": 14,
+      "pdfPage": 14,
+      "raw": "150 Pack x3 Cola less de algodón y puntilla. T: único. C: Blanco - Negro - Rosa vintage."
+    },
+    "priceHits": [
+      {
+        "brandOriginal": "MAIA",
+        "brandNormalized": "maia",
+        "codeOriginal": "MAIA 150",
+        "codeNormalized": "150",
+        "name": "MAIA 150",
+        "costWithoutTax": 2579,
+        "priceSource": "Lista Besol 29062026"
+      },
+      {
+        "brandOriginal": "MAXIMA",
+        "brandNormalized": "maxima",
+        "codeOriginal": "MAXIMA 150",
+        "codeNormalized": "150",
+        "name": "MAXIMA 150",
+        "costWithoutTax": 5741,
+        "priceSource": "Lista Besol 29062026"
+      }
+    ]
+  },
+  {
+    "reason": "probable",
+    "catalog": {
+      "brandOriginal": "Kaury",
+      "codeOriginal": "152",
+      "description": "Pack x3 Cola less de morley, con elástico personalizado",
+      "sizes": [
+        "Único"
+      ],
+      "colors": [
+        "Blanco",
+        "Gris humo",
+        "Negro"
+      ],
+      "catalogPage": 15,
+      "pdfPage": 15,
+      "raw": "152 Pack x3 Cola less de morley, con elástico personalizado. T: único. C: Blanco - Gris humo - Negro"
+    },
+    "priceHits": [
+      {
+        "brandOriginal": "MAXIMA",
+        "brandNormalized": "maxima",
+        "codeOriginal": "MAXIMA 152",
+        "codeNormalized": "152",
+        "name": "MAXIMA 152",
+        "costWithoutTax": 7904,
+        "priceSource": "Lista Besol 29062026"
+      }
+    ]
+  },
+  {
+    "reason": "ambiguous",
+    "catalog": {
+      "brandOriginal": "Kaury",
+      "codeOriginal": "102",
+      "description": "Pack x3 Cola less regulable de algodón flúo",
+      "sizes": [
+        "Único"
+      ],
+      "colors": [
+        "Amarillo",
+        "Fucsia",
+        "Naranja. PACK X3"
+      ],
+      "catalogPage": 16,
+      "pdfPage": 16,
+      "raw": "102 Pack x3 Cola less regulable de algodón flúo. T: único. C: Amarillo - Fucsia - Naranja. PACK X3"
+    },
+    "priceHits": [
+      {
+        "brandOriginal": "MAREY",
+        "brandNormalized": "marey",
+        "codeOriginal": "MAREY 102",
+        "codeNormalized": "102",
+        "name": "MAREY 102",
+        "costWithoutTax": 7155,
+        "priceSource": "Lista Besol 29062026"
+      },
+      {
+        "brandOriginal": "MAXIMA",
+        "brandNormalized": "maxima",
+        "codeOriginal": "MAXIMA 102",
+        "codeNormalized": "102",
+        "name": "MAXIMA 102",
+        "costWithoutTax": 4659,
+        "priceSource": "Lista Besol 29062026"
+      }
+    ]
+  }
+]

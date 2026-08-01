@@ -1,0 +1,5321 @@
+[
+  {
+    "id": "kaury-8244",
+    "slug": "kaury-8244-conjunto-de-puntilla-y-tul-personalizado",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8244",
+    "codeNormalized": "8244",
+    "name": "KAURY 8244",
+    "description": "Conjunto de puntilla y tul personalizado. Corpiño triángulo con bretel regulable y bombacha semi less",
+    "category": "corseteria",
+    "catalogPage": 4,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 4,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-004.png",
+        "type": "official-catalog",
+        "verified": true
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100",
+      "Único"
+    ],
+    "colors": [
+      "Fresa",
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "Corpiño 85",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Corpiño 85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Corpiño 90",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Corpiño 90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Corpiño 95",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Corpiño 95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Corpiño 100",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Corpiño 100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Bombacha Único",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Bombacha Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 12397,
+    "taxPercentage": 21,
+    "costWithTax": 15000.369999999999,
+    "commercialMargin": 70,
+    "salePrice": 25500.628999999997,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público.",
+      "Talles por componente verificados en página impresa 4: corpiño 85 al 100; bombacha talle único."
+    ],
+    "active": true,
+    "sizeComponents": [
+      {
+        "component": "corpino",
+        "label": "Corpiño",
+        "sizes": [
+          "85",
+          "90",
+          "95",
+          "100"
+        ]
+      },
+      {
+        "component": "bombacha",
+        "label": "Bombacha",
+        "sizes": [
+          "Único"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kaury-8248",
+    "slug": "kaury-8248-conjunto-de-puntilla-mini-lentejuelas-c",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8248",
+    "codeNormalized": "8248",
+    "name": "KAURY 8248",
+    "description": "Conjunto de puntilla mini lentejuelas. Corpiño con arco y cola less",
+    "category": "corseteria",
+    "catalogPage": 4,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 4,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-004.png",
+        "type": "official-catalog",
+        "verified": true
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Gris humo",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 16307,
+    "taxPercentage": 21,
+    "costWithTax": 19731.47,
+    "commercialMargin": 70,
+    "salePrice": 33543.499,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8204",
+    "slug": "kaury-8204-conjunto-de-puntilla-con-detalles-en-mic",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8204",
+    "codeNormalized": "8204",
+    "name": "Kaury 8204",
+    "description": "Conjunto de puntilla con detalles en microfibra. Corpiño con arco y cola less regulable",
+    "category": "corseteria",
+    "catalogPage": 5,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 4,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-004.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85 al"
+    ],
+    "colors": [],
+    "variants": [
+      {
+        "size": "85 al",
+        "color": null,
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 15642,
+    "taxPercentage": 21,
+    "costWithTax": 18926.82,
+    "commercialMargin": 70,
+    "salePrice": 32175.593999999997,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8231",
+    "slug": "kaury-8231-conjunto-de-encaje-corpino-taza-soft-co",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8231",
+    "codeNormalized": "8231",
+    "name": "KAURY 8231",
+    "description": "Conjunto de encaje. Corpiño taza soft con push up, con detalle en centro y cola less regulable",
+    "category": "corseteria",
+    "catalogPage": 5,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 4,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-004.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Rojo",
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 14643,
+    "taxPercentage": 21,
+    "costWithTax": 17718.03,
+    "commercialMargin": 70,
+    "salePrice": 30120.650999999998,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8249",
+    "slug": "kaury-8249-conjunto-de-tela-engomada-snake-corpino",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8249",
+    "codeNormalized": "8249",
+    "name": "KAURY 8249",
+    "description": "Conjunto de tela engomada snake. Corpiño triangulito con detalle en espalda y cola less",
+    "category": "corseteria",
+    "catalogPage": 5,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 4,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-004.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 11398,
+    "taxPercentage": 21,
+    "costWithTax": 13791.58,
+    "commercialMargin": 70,
+    "salePrice": 23445.685999999998,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8252",
+    "slug": "kaury-8252-body-cola-less-manga-larga-de-tul-con-br",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8252",
+    "codeNormalized": "8252",
+    "name": "KAURY 8252",
+    "description": "Body cola less manga larga de tul con brillos",
+    "category": "corseteria",
+    "catalogPage": 5,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 4,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-004.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "colors": [
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "1",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "4",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 11731,
+    "taxPercentage": 21,
+    "costWithTax": 14194.51,
+    "commercialMargin": 70,
+    "salePrice": 24130.667,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-4030",
+    "slug": "kaury-4030-conjunto-de-puntilla-y-microfibra-corpi",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "4030",
+    "codeNormalized": "4030",
+    "name": "KAURY 4030",
+    "description": "Conjunto de puntilla y microfibra. Corpiño taza soft con push up y cola less",
+    "category": "corseteria",
+    "catalogPage": 6,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 5,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-005.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Fucsia flúo",
+      "Gris humo",
+      "Negro",
+      "Nude",
+      "Rojo",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Fucsia flúo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Fucsia flúo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Fucsia flúo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Fucsia flúo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 13645,
+    "taxPercentage": 21,
+    "costWithTax": 16510.45,
+    "commercialMargin": 70,
+    "salePrice": 28067.765,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-7020",
+    "slug": "kaury-7020-conjunto-de-puntilla-y-microfibra-corpi",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "7020",
+    "codeNormalized": "7020",
+    "name": "KAURY 7020",
+    "description": "Conjunto de puntilla y microfibra. Corpiño triangulito y cola less",
+    "category": "corseteria",
+    "catalogPage": 6,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 5,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-005.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "90 al"
+    ],
+    "colors": [],
+    "variants": [
+      {
+        "size": "90 al",
+        "color": null,
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 10733,
+    "taxPercentage": 21,
+    "costWithTax": 12986.93,
+    "commercialMargin": 70,
+    "salePrice": 22077.781,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8225",
+    "slug": "kaury-8225-conjunto-de-puntilla-y-tul-corpino-taza",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8225",
+    "codeNormalized": "8225",
+    "name": "KAURY 8225",
+    "description": "Conjunto de puntilla y tul. Corpiño taza soft sin push up y cola less",
+    "category": "corseteria",
+    "catalogPage": 6,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 5,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-005.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85 al"
+    ],
+    "colors": [],
+    "variants": [
+      {
+        "size": "85 al",
+        "color": null,
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 14144,
+    "taxPercentage": 21,
+    "costWithTax": 17114.239999999998,
+    "commercialMargin": 70,
+    "salePrice": 29094.207999999995,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8226",
+    "slug": "kaury-8226-conjunto-de-puntilla-corpino-triangulit",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8226",
+    "codeNormalized": "8226",
+    "name": "KAURY 8226",
+    "description": "Conjunto de puntilla. Corpiño triangulito con breteles en escote y cola less regulable",
+    "category": "corseteria",
+    "catalogPage": 6,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 5,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-005.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Fresa",
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 11232,
+    "taxPercentage": 21,
+    "costWithTax": 13590.72,
+    "commercialMargin": 70,
+    "salePrice": 23104.224,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-4710",
+    "slug": "kaury-4710-conjunto-de-puntilla-y-microfibra-corpi",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "4710",
+    "codeNormalized": "4710",
+    "name": "Kaury 4710",
+    "description": "Conjunto de puntilla y microfibra. Corpiño taza soft sin push up y semi less",
+    "category": "corseteria",
+    "catalogPage": 7,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 6,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-006.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Bordó",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Bordó",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Bordó",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Bordó",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Bordó",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 13395,
+    "taxPercentage": 21,
+    "costWithTax": 16207.949999999999,
+    "commercialMargin": 70,
+    "salePrice": 27553.514999999996,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8175",
+    "slug": "kaury-8175-conjunto-de-puntilla-con-elastico-person",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8175",
+    "codeNormalized": "8175",
+    "name": "Kaury 8175",
+    "description": "Conjunto de puntilla con elástico personalizado. Corpiño taza soft con push up y cola less",
+    "category": "corseteria",
+    "catalogPage": 7,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 6,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-006.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage",
+      "Verde militar"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Verde militar",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Verde militar",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Verde militar",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Verde militar",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 16058,
+    "taxPercentage": 21,
+    "costWithTax": 19430.18,
+    "commercialMargin": 70,
+    "salePrice": 33031.306,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8212",
+    "slug": "kaury-8212-remera-de-microfibra-manga-larga",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8212",
+    "codeNormalized": "8212",
+    "name": "KAURY 8212",
+    "description": "Remera de microfibra, manga larga",
+    "category": "corseteria",
+    "catalogPage": 7,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 6,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-006.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Nude"
+    ],
+    "variants": [
+      {
+        "size": "1",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "1",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "1",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 13478,
+    "taxPercentage": 21,
+    "costWithTax": 16308.38,
+    "commercialMargin": 70,
+    "salePrice": 27724.246,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8219",
+    "slug": "kaury-8219-conjunto-de-microfibra-y-puntilla-corpi",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8219",
+    "codeNormalized": "8219",
+    "name": "KAURY 8219",
+    "description": "Conjunto de microfibra y puntilla. Corpiño taza soft sin push up y cola less regulable",
+    "category": "corseteria",
+    "catalogPage": 7,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 6,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-006.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [],
+    "colors": [],
+    "variants": [
+      {
+        "size": null,
+        "color": null,
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 15558,
+    "taxPercentage": 21,
+    "costWithTax": 18825.18,
+    "commercialMargin": 70,
+    "salePrice": 32002.806,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8236",
+    "slug": "kaury-8236-pack-x-3-de-cola-less-en-v-de-morley-sin",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8236",
+    "codeNormalized": "8236",
+    "name": "KAURY 8236",
+    "description": "Pack x 3 de cola less en V de morley sin costura",
+    "category": "corseteria",
+    "catalogPage": 8,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 7,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-007.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "S-M",
+      "L-XL"
+    ],
+    "colors": [
+      "Blanco",
+      "Nude",
+      "Rosa",
+      "Gris",
+      "Negro",
+      "Verde"
+    ],
+    "variants": [
+      {
+        "size": "S-M",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Rosa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Gris",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Verde",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Rosa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Gris",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Verde",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 10566,
+    "taxPercentage": 21,
+    "costWithTax": 12784.859999999999,
+    "commercialMargin": 70,
+    "salePrice": 21734.262,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-8237",
+    "slug": "kaury-8237-pack-x-3-de-cola-less-regulable-de-morle",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8237",
+    "codeNormalized": "8237",
+    "name": "KAURY 8237",
+    "description": "Pack x 3 de cola less regulable de morley sin costura",
+    "category": "corseteria",
+    "catalogPage": 8,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 7,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-007.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "S-M",
+      "L-XL"
+    ],
+    "colors": [
+      "Blanco",
+      "Nude",
+      "Rosa",
+      "Gris",
+      "Negro",
+      "Verde"
+    ],
+    "variants": [
+      {
+        "size": "S-M",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Rosa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Gris",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Verde",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Rosa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Gris",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Verde",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 11565,
+    "taxPercentage": 21,
+    "costWithTax": 13993.65,
+    "commercialMargin": 70,
+    "salePrice": 23789.204999999998,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-8238",
+    "slug": "kaury-8238-pack-x-3-de-cola-less-en-v-de-microfibra",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8238",
+    "codeNormalized": "8238",
+    "name": "KAURY 8238",
+    "description": "Pack x 3 de cola less en V de microfibra sin costura",
+    "category": "corseteria",
+    "catalogPage": 8,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 7,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-007.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "S-M",
+      "L-XL"
+    ],
+    "colors": [
+      "Blanco",
+      "Nude",
+      "Rosa",
+      "Gris",
+      "Negro",
+      "Verde"
+    ],
+    "variants": [
+      {
+        "size": "S-M",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Rosa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Gris",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Verde",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Rosa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Gris",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Verde",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 9984,
+    "taxPercentage": 21,
+    "costWithTax": 12080.64,
+    "commercialMargin": 70,
+    "salePrice": 20537.088,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-8239",
+    "slug": "kaury-8239-pack-x-3-de-cola-less-regulable-de-micro",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8239",
+    "codeNormalized": "8239",
+    "name": "KAURY 8239",
+    "description": "Pack x 3 de cola less regulable de microfibra sin costura",
+    "category": "corseteria",
+    "catalogPage": 8,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 7,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-007.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "S-M",
+      "L-XL"
+    ],
+    "colors": [
+      "Blanco",
+      "Nude",
+      "Rosa",
+      "Gris",
+      "Negro",
+      "Verde"
+    ],
+    "variants": [
+      {
+        "size": "S-M",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Rosa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Gris",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "S-M",
+        "color": "Verde",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Rosa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Gris",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "L-XL",
+        "color": "Verde",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 11066,
+    "taxPercentage": 21,
+    "costWithTax": 13389.859999999999,
+    "commercialMargin": 70,
+    "salePrice": 22762.762,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-8102",
+    "slug": "kaury-8102-conjunto-de-algodon-y-puntilla-corpino",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8102",
+    "codeNormalized": "8102",
+    "name": "Kaury 8102",
+    "description": "Conjunto de algodón y puntilla. Corpiño taza soft con push up y cola less",
+    "category": "corseteria",
+    "catalogPage": 9,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 8,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-008.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85 al"
+    ],
+    "colors": [],
+    "variants": [
+      {
+        "size": "85 al",
+        "color": null,
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 13229,
+    "taxPercentage": 21,
+    "costWithTax": 16007.09,
+    "commercialMargin": 70,
+    "salePrice": 27212.053,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8215",
+    "slug": "kaury-8215-conjunto-de-morley-corpino-top-de-doble",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8215",
+    "codeNormalized": "8215",
+    "name": "KAURY 8215",
+    "description": "Conjunto de morley. Corpiño top de doble tela y cola less",
+    "category": "corseteria",
+    "catalogPage": 9,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 8,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-008.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Visón"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Visón",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Visón",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Visón",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Visón",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 10234,
+    "taxPercentage": 21,
+    "costWithTax": 12383.14,
+    "commercialMargin": 70,
+    "salePrice": 21051.338,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8240",
+    "slug": "kaury-8240-conjunto-de-morley-sin-costura-corpino",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8240",
+    "codeNormalized": "8240",
+    "name": "KAURY 8240",
+    "description": "Conjunto de morley sin costura. Corpiño taza soft con push up y cola less",
+    "category": "corseteria",
+    "catalogPage": 9,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 8,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-008.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Borravino",
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Borravino",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Borravino",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Borravino",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Borravino",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 17139,
+    "taxPercentage": 21,
+    "costWithTax": 20738.19,
+    "commercialMargin": 70,
+    "salePrice": 35254.922999999995,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-4790",
+    "slug": "kaury-4790-conjunto-de-microfibra-y-puntilla-corpi",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "4790",
+    "codeNormalized": "4790",
+    "name": "Kaury 4790",
+    "description": "Conjunto de microfibra y puntilla. Corpiño taza soft con push up y cola less",
+    "category": "corseteria",
+    "catalogPage": 10,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 9,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-009.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Fresa",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 14061,
+    "taxPercentage": 21,
+    "costWithTax": 17013.81,
+    "commercialMargin": 70,
+    "salePrice": 28923.477000000003,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8165",
+    "slug": "kaury-8165-conjunto-de-microfibra-corpino-taza-sof",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8165",
+    "codeNormalized": "8165",
+    "name": "Kaury 8165",
+    "description": "Conjunto de microfibra. Corpiño taza soft con push up y cola less",
+    "category": "corseteria",
+    "catalogPage": 10,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 9,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-009.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85 al"
+    ],
+    "colors": [],
+    "variants": [
+      {
+        "size": "85 al",
+        "color": null,
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 12563,
+    "taxPercentage": 21,
+    "costWithTax": 15201.23,
+    "commercialMargin": 70,
+    "salePrice": 25842.091,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8192",
+    "slug": "kaury-8192-conjunto-de-microfibra-corpino-premolde",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8192",
+    "codeNormalized": "8192",
+    "name": "Kaury 8192",
+    "description": "Conjunto de microfibra. Corpiño premoldeado de tela doble y cola less",
+    "category": "corseteria",
+    "catalogPage": 10,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 9,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-009.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "90 al"
+    ],
+    "colors": [],
+    "variants": [
+      {
+        "size": "90 al",
+        "color": null,
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 10400,
+    "taxPercentage": 21,
+    "costWithTax": 12584,
+    "commercialMargin": 70,
+    "salePrice": 21392.8,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8214",
+    "slug": "kaury-8214-conjunto-de-morley-corpino-taza-soft-co",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8214",
+    "codeNormalized": "8214",
+    "name": "KAURY 8214",
+    "description": "Conjunto de morley. Corpiño taza soft con push up y cola less regulable",
+    "category": "corseteria",
+    "catalogPage": 10,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 9,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-009.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Gris humo",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 15558,
+    "taxPercentage": 21,
+    "costWithTax": 18825.18,
+    "commercialMargin": 70,
+    "salePrice": 32002.806,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-4950",
+    "slug": "kaury-4950-conjunto-de-algodon-y-puntilla-corpino",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "4950",
+    "codeNormalized": "4950",
+    "name": "Kaury 4950 Conjunto Algodón con Mariposa",
+    "description": "Conjunto de algodón y puntilla. Corpiño taza soft con push up y cola less",
+    "category": "corseteria",
+    "catalogPage": 11,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 11,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-011.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [],
+    "colors": [],
+    "variants": [
+      {
+        "size": null,
+        "color": null,
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 13146,
+    "taxPercentage": 21,
+    "costWithTax": 15906.66,
+    "commercialMargin": 70,
+    "salePrice": 27041.322,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8130",
+    "slug": "kaury-8130-conjunto-de-algodon-corpino-taza-soft-t",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8130",
+    "codeNormalized": "8130",
+    "name": "Kaury 8130",
+    "description": "Conjunto de algodón. Corpiño taza soft triangulito sin push up y cola less",
+    "category": "corseteria",
+    "catalogPage": 11,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 11,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-011.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [],
+    "colors": [],
+    "variants": [
+      {
+        "size": null,
+        "color": null,
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 11315,
+    "taxPercentage": 21,
+    "costWithTax": 13691.15,
+    "commercialMargin": 70,
+    "salePrice": 23274.954999999998,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8185",
+    "slug": "kaury-8185-conjunto-de-algodon-y-elastico-personali",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8185",
+    "codeNormalized": "8185",
+    "name": "Kaury 8185 Conjunto de Algodón",
+    "description": "Conjunto de algodón y elástico personalizado. Corpiño triangulito y cola less",
+    "category": "corseteria",
+    "catalogPage": 11,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 11,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-011.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [],
+    "colors": [],
+    "variants": [
+      {
+        "size": null,
+        "color": null,
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 10067,
+    "taxPercentage": 21,
+    "costWithTax": 12181.07,
+    "commercialMargin": 70,
+    "salePrice": 20707.819,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-8191",
+    "slug": "kaury-8191-conjunto-de-microfibra-corpino-triangul",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "8191",
+    "codeNormalized": "8191",
+    "name": "Kaury 8191 Conjunto Microfibra y Colaless Regulable",
+    "description": "Conjunto de microfibra. Corpiño triangulito premoldeado de tela doble y cola less regulable",
+    "category": "corseteria",
+    "catalogPage": 11,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 11,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-011.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [],
+    "colors": [],
+    "variants": [
+      {
+        "size": null,
+        "color": null,
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 11814,
+    "taxPercentage": 21,
+    "costWithTax": 14294.939999999999,
+    "commercialMargin": 70,
+    "salePrice": 24301.397999999997,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true
+  },
+  {
+    "id": "kaury-153",
+    "slug": "kaury-153-pack-x2-cola-less-de-tul-y-microfibra",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "153",
+    "codeNormalized": "153",
+    "name": "Kaury 153",
+    "description": "Pack x2 Cola less de tul y microfibra",
+    "category": "corseteria",
+    "catalogPage": 12,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": null,
+    "images": [
+      {
+        "sourcePage": 12,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-012.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Rosa vintage",
+      "Gris humo",
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": null,
+    "taxPercentage": 21,
+    "costWithTax": null,
+    "commercialMargin": 70,
+    "salePrice": null,
+    "promotionalPrice": null,
+    "priceStatus": "pending",
+    "stockStatus": "unknown",
+    "matchingStatus": "not-found",
+    "confidence": 0.2,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta."
+    ],
+    "active": true,
+    "packPresentation": "PACK X2"
+  },
+  {
+    "id": "kaury-155",
+    "slug": "kaury-155-pack-x3-cola-less-de-puntilla-con-elast",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "155",
+    "codeNormalized": "155",
+    "name": "KAURY 155",
+    "description": "Pack x3 Cola less de puntilla, con elástico personalizado",
+    "category": "corseteria",
+    "catalogPage": 12,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 12,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-012.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Gris humo"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 7821,
+    "taxPercentage": 21,
+    "costWithTax": 9463.41,
+    "commercialMargin": 70,
+    "salePrice": 16087.796999999999,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-163",
+    "slug": "kaury-163-pack-x3-cola-less-regulable-de-puntilla",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "163",
+    "codeNormalized": "163",
+    "name": "KAURY 163",
+    "description": "Pack x3 Cola less regulable de puntilla",
+    "category": "corseteria",
+    "catalogPage": 12,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 12,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-012.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 9318,
+    "taxPercentage": 21,
+    "costWithTax": 11274.779999999999,
+    "commercialMargin": 70,
+    "salePrice": 19167.125999999997,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-101",
+    "slug": "kaury-101-pack-x3-cola-less-regulable-de-microfibr",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "101",
+    "codeNormalized": "101",
+    "name": "Kaury 101",
+    "description": "Pack x3 Cola less regulable de microfibra lisa y estampada",
+    "category": "corseteria",
+    "catalogPage": 13,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": null,
+    "images": [
+      {
+        "sourcePage": 13,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-013.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Wild flower",
+      "Blanco",
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Wild flower",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": null,
+    "taxPercentage": 21,
+    "costWithTax": null,
+    "commercialMargin": 70,
+    "salePrice": null,
+    "promotionalPrice": null,
+    "priceStatus": "pending",
+    "stockStatus": "unknown",
+    "matchingStatus": "ambiguous",
+    "confidence": 0.35,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Matching ambiguous: requiere revisión manual. Precio no aplicado."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-134",
+    "slug": "kaury-134-pack-x3-cola-less-regulable-de-microfibr",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "134",
+    "codeNormalized": "134",
+    "name": "KAURY 134",
+    "description": "Pack x3 Cola less regulable de microfibra",
+    "category": "corseteria",
+    "catalogPage": 13,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 13,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-013.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Rosa vintage",
+      "Nude",
+      "Negro",
+      "Gris humo",
+      "Fresa",
+      "Amarillo flúo",
+      "Verde inglés",
+      "Fucsia flúo"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Amarillo flúo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Verde inglés",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Fucsia flúo",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 8154,
+    "taxPercentage": 21,
+    "costWithTax": 9866.34,
+    "commercialMargin": 70,
+    "salePrice": 16772.778,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-135",
+    "slug": "kaury-135-pack-x3-cola-less-regulable-de-microfibr",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "135",
+    "codeNormalized": "135",
+    "name": "Kaury 135",
+    "description": "Pack x3 Cola less regulable de microfibra estampada",
+    "category": "corseteria",
+    "catalogPage": 13,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": null,
+    "images": [
+      {
+        "sourcePage": 13,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-013.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Rosa",
+      "Verde"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Verde",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": null,
+    "taxPercentage": 21,
+    "costWithTax": null,
+    "commercialMargin": 70,
+    "salePrice": null,
+    "promotionalPrice": null,
+    "priceStatus": "pending",
+    "stockStatus": "unknown",
+    "matchingStatus": "not-found",
+    "confidence": 0.2,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-18",
+    "slug": "kaury-18-pack-x3-cola-less-de-microfibra-y-puntil",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "18",
+    "codeNormalized": "18",
+    "name": "Kaury 18 Pack x 3 Cola Less",
+    "description": "Pack x3 Cola less de microfibra y puntilla",
+    "category": "corseteria",
+    "catalogPage": 13,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 13,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-013.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Nude"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 8320,
+    "taxPercentage": 21,
+    "costWithTax": 10067.199999999999,
+    "commercialMargin": 70,
+    "salePrice": 17114.239999999998,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-115",
+    "slug": "kaury-115-pack-x3-vedetina-de-morley-con-elastico",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "115",
+    "codeNormalized": "115",
+    "name": "Kaury 115",
+    "description": "Pack x3 Vedetina de morley, con elástico personalizado",
+    "category": "corseteria",
+    "catalogPage": 14,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": null,
+    "images": [
+      {
+        "sourcePage": 14,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-014.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": null,
+    "taxPercentage": 21,
+    "costWithTax": null,
+    "commercialMargin": 70,
+    "salePrice": null,
+    "promotionalPrice": null,
+    "priceStatus": "pending",
+    "stockStatus": "unknown",
+    "matchingStatus": "not-found",
+    "confidence": 0.2,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-137",
+    "slug": "kaury-137-pack-x3-micro-cola-less-de-microfibra-c",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "137",
+    "codeNormalized": "137",
+    "name": "Kaury 137",
+    "description": "Pack x3 Micro cola less de microfibra, con elástico personalizado",
+    "category": "corseteria",
+    "catalogPage": 14,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": null,
+    "images": [
+      {
+        "sourcePage": 14,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-014.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Amarillo flúo",
+      "Fucsia flúo",
+      "Negro",
+      "Fresa",
+      "Gris humo"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Amarillo flúo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Fucsia flúo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Fresa",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": null,
+    "taxPercentage": 21,
+    "costWithTax": null,
+    "commercialMargin": 70,
+    "salePrice": null,
+    "promotionalPrice": null,
+    "priceStatus": "pending",
+    "stockStatus": "unknown",
+    "matchingStatus": "not-found",
+    "confidence": 0.2,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-150",
+    "slug": "kaury-150-pack-x3-cola-less-de-algodon-y-puntilla",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "150",
+    "codeNormalized": "150",
+    "name": "Kaury 150",
+    "description": "Pack x3 Cola less de algodón y puntilla",
+    "category": "corseteria",
+    "catalogPage": 14,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": null,
+    "images": [
+      {
+        "sourcePage": 14,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-014.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": null,
+    "taxPercentage": 21,
+    "costWithTax": null,
+    "commercialMargin": 70,
+    "salePrice": null,
+    "promotionalPrice": null,
+    "priceStatus": "pending",
+    "stockStatus": "unknown",
+    "matchingStatus": "ambiguous",
+    "confidence": 0.35,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Matching ambiguous: requiere revisión manual. Precio no aplicado."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-83",
+    "slug": "kaury-83-pack-x3-cola-less-de-algodon",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "83",
+    "codeNormalized": "83",
+    "name": "KAURY 83 VARIOS 1",
+    "description": "Pack x3 Cola less de algodón",
+    "category": "corseteria",
+    "catalogPage": 14,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 14,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-014.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 6822,
+    "taxPercentage": 21,
+    "costWithTax": 8254.619999999999,
+    "commercialMargin": 70,
+    "salePrice": 14032.853999999998,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-114",
+    "slug": "kaury-114-pack-x3-cola-less-de-morley-con-elastic",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "114",
+    "codeNormalized": "114",
+    "name": "Kaury 114 Pack x 3 Cola Less",
+    "description": "Pack x3 Cola less de morley, con elástico personalizado",
+    "category": "corseteria",
+    "catalogPage": 15,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 15,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-015.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 7238,
+    "taxPercentage": 21,
+    "costWithTax": 8757.98,
+    "commercialMargin": 70,
+    "salePrice": 14888.565999999999,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-116",
+    "slug": "kaury-116-micro-cola-less-de-morley-con-elastico",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "116",
+    "codeNormalized": "116",
+    "name": "Kaury 116 Pack x 3 Cola Less",
+    "description": "Micro cola less de morley, con elástico personalizado",
+    "category": "corseteria",
+    "catalogPage": 15,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 15,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-015.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 8320,
+    "taxPercentage": 21,
+    "costWithTax": 10067.199999999999,
+    "commercialMargin": 70,
+    "salePrice": 17114.239999999998,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-117",
+    "slug": "kaury-117-pack-x3-cola-less-tiro-alto-de-morley-c",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "117",
+    "codeNormalized": "117",
+    "name": "Kaury 117 Pack x 3 Cola Less",
+    "description": "Pack x3 Cola less tiro alto de morley, con elástico personalizado",
+    "category": "corseteria",
+    "catalogPage": 15,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 15,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-015.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 8736,
+    "taxPercentage": 21,
+    "costWithTax": 10570.56,
+    "commercialMargin": 70,
+    "salePrice": 17969.951999999997,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-152",
+    "slug": "kaury-152-pack-x3-cola-less-de-morley-con-elastic",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "152",
+    "codeNormalized": "152",
+    "name": "Kaury 152",
+    "description": "Pack x3 Cola less de morley, con elástico personalizado",
+    "category": "corseteria",
+    "catalogPage": 15,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": null,
+    "images": [
+      {
+        "sourcePage": 15,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-015.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Gris humo",
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Gris humo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": null,
+    "taxPercentage": 21,
+    "costWithTax": null,
+    "commercialMargin": 70,
+    "salePrice": null,
+    "promotionalPrice": null,
+    "priceStatus": "pending",
+    "stockStatus": "unknown",
+    "matchingStatus": "probable",
+    "confidence": 0.55,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Matching probable: requiere revisión manual. Precio no aplicado."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-102",
+    "slug": "kaury-102-pack-x3-cola-less-regulable-de-algodon-f",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "102",
+    "codeNormalized": "102",
+    "name": "Kaury 102",
+    "description": "Pack x3 Cola less regulable de algodón flúo",
+    "category": "corseteria",
+    "catalogPage": 16,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": null,
+    "images": [
+      {
+        "sourcePage": 16,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-016.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Amarillo",
+      "Fucsia",
+      "Naranja"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Amarillo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Fucsia",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Naranja",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": null,
+    "taxPercentage": 21,
+    "costWithTax": null,
+    "commercialMargin": 70,
+    "salePrice": null,
+    "promotionalPrice": null,
+    "priceStatus": "pending",
+    "stockStatus": "unknown",
+    "matchingStatus": "ambiguous",
+    "confidence": 0.35,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Matching ambiguous: requiere revisión manual. Precio no aplicado."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-159",
+    "slug": "kaury-159-pack-x3-cola-less-de-algodon",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "159",
+    "codeNormalized": "159",
+    "name": "KAURY 159",
+    "description": "Pack x3 Cola less de algodón",
+    "category": "corseteria",
+    "catalogPage": 16,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 16,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-016.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "1",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "1",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "1",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 7405,
+    "taxPercentage": 21,
+    "costWithTax": 8960.05,
+    "commercialMargin": 70,
+    "salePrice": 15232.085,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-160",
+    "slug": "kaury-160-pack-x3-culotte-less-de-algodon",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "160",
+    "codeNormalized": "160",
+    "name": "KAURY 160",
+    "description": "Pack x3 Culotte less de algodón",
+    "category": "corseteria",
+    "catalogPage": 16,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 16,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-016.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "1",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "1",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "1",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 7654,
+    "taxPercentage": 21,
+    "costWithTax": 9261.34,
+    "commercialMargin": 70,
+    "salePrice": 15744.278,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-161",
+    "slug": "kaury-161-pack-x3-vedetina-de-algodon",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "161",
+    "codeNormalized": "161",
+    "name": "KAURY 161",
+    "description": "Pack x3 Vedetina de algodón",
+    "category": "corseteria",
+    "catalogPage": 16,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 16,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-016.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "1",
+      "2",
+      "3"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "1",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "1",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "1",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "2",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "3",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 8653,
+    "taxPercentage": 21,
+    "costWithTax": 10470.13,
+    "commercialMargin": 70,
+    "salePrice": 17799.220999999998,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-31",
+    "slug": "kaury-31-pack-x3-cola-less-de-algodon-liso-y-esta",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "31",
+    "codeNormalized": "31",
+    "name": "KAURY 31 SURTIDO 1",
+    "description": "Pack x3 Cola less de algodón liso y estampado",
+    "category": "corseteria",
+    "catalogPage": 17,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 17,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-017.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Azul floreado",
+      "Gris melange",
+      "Rosa vintage",
+      "Blanco",
+      "Camuflado",
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Azul floreado",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Gris melange",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Camuflado",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 7488,
+    "taxPercentage": 21,
+    "costWithTax": 9060.48,
+    "commercialMargin": 70,
+    "salePrice": 15402.815999999999,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-34",
+    "slug": "kaury-34-pack-x3-cola-less-de-algodon",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "34",
+    "codeNormalized": "34",
+    "name": "Kaury 34 Pack x 3 Cola Less",
+    "description": "Pack x3 Cola less de algodón",
+    "category": "corseteria",
+    "catalogPage": 17,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 17,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-017.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Nude"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 6822,
+    "taxPercentage": 21,
+    "costWithTax": 8254.619999999999,
+    "commercialMargin": 70,
+    "salePrice": 14032.853999999998,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-35",
+    "slug": "kaury-35-pack-x3-vedetina-de-algodon",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "35",
+    "codeNormalized": "35",
+    "name": "Kaury 35 Pack x 3 Vedetina",
+    "description": "Pack x3 Vedetina de algodón",
+    "category": "corseteria",
+    "catalogPage": 17,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 17,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-017.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Nude"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 7987,
+    "taxPercentage": 21,
+    "costWithTax": 9664.27,
+    "commercialMargin": 70,
+    "salePrice": 16429.259000000002,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-74",
+    "slug": "kaury-74-pack-x3-cola-less-regulable-de-algodon-l",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "74",
+    "codeNormalized": "74",
+    "name": "KAURY 74 VARIOS 1",
+    "description": "Pack x3 Cola less regulable de algodón liso y estampado",
+    "category": "corseteria",
+    "catalogPage": 17,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 17,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-017.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Azul floreado",
+      "Gris melange",
+      "Rosa vintage",
+      "Blanco",
+      "Camuflado",
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Azul floreado",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Gris melange",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Camuflado",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 8736,
+    "taxPercentage": 21,
+    "costWithTax": 10570.56,
+    "commercialMargin": 70,
+    "salePrice": 17969.951999999997,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-103",
+    "slug": "kaury-103-pack-x2-boxer-femenino-de-algodon-con-e",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "103",
+    "codeNormalized": "103",
+    "name": "Kaury 103 Pack x 2 Bóxer Femeninos",
+    "description": "Pack x2 Boxer femenino de algodón, con elástico personalizado",
+    "category": "corseteria",
+    "catalogPage": 18,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 18,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-018.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Rosa vintage",
+      "Blanco",
+      "Gris melange",
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Gris melange",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 9152,
+    "taxPercentage": 21,
+    "costWithTax": 11073.92,
+    "commercialMargin": 70,
+    "salePrice": 18825.664,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X2"
+  },
+  {
+    "id": "kaury-122",
+    "slug": "kaury-122-pack-x3-cola-less-de-algodon-liso-con-e",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "122",
+    "codeNormalized": "122",
+    "name": "KAURY 122",
+    "description": "Pack x3 Cola less de algodón liso, con estampa",
+    "category": "corseteria",
+    "catalogPage": 18,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 18,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-018.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 7821,
+    "taxPercentage": 21,
+    "costWithTax": 9463.41,
+    "commercialMargin": 70,
+    "salePrice": 16087.796999999999,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-127",
+    "slug": "kaury-127-pack-x3-cola-less-de-algodon-con-elasti",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "127",
+    "codeNormalized": "127",
+    "name": "KAURY 127",
+    "description": "Pack x3 Cola less de algodón, con elástico personalizado",
+    "category": "corseteria",
+    "catalogPage": 18,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 18,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-018.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Fucsia",
+      "Naranja flúo",
+      "Negro",
+      "Gris melange",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Fucsia",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Naranja flúo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Gris melange",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 7238,
+    "taxPercentage": 21,
+    "costWithTax": 8757.98,
+    "commercialMargin": 70,
+    "salePrice": 14888.565999999999,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-131",
+    "slug": "kaury-131-pack-x3-vedetina-de-algodon-con-elastic",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "131",
+    "codeNormalized": "131",
+    "name": "Kaury 131",
+    "description": "Pack x3 Vedetina de algodón, con elástico personalizado",
+    "category": "corseteria",
+    "catalogPage": 18,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": null,
+    "images": [
+      {
+        "sourcePage": 18,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-018.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": null,
+    "taxPercentage": 21,
+    "costWithTax": null,
+    "commercialMargin": 70,
+    "salePrice": null,
+    "promotionalPrice": null,
+    "priceStatus": "pending",
+    "stockStatus": "unknown",
+    "matchingStatus": "not-found",
+    "confidence": 0.2,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-110",
+    "slug": "kaury-110-pack-x3-cola-less-de-algodon",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "110",
+    "codeNormalized": "110",
+    "name": "Kaury 110 Pack x 3 Cola Less",
+    "description": "Pack x3 Cola less de algodón",
+    "category": "corseteria",
+    "catalogPage": 19,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 19,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-019.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Gris melange",
+      "Rosa vintage",
+      "Lila"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Gris melange",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Lila",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 6989,
+    "taxPercentage": 21,
+    "costWithTax": 8456.69,
+    "commercialMargin": 70,
+    "salePrice": 14376.373,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-111",
+    "slug": "kaury-111-pack-x3-vedetina-de-algodon",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "111",
+    "codeNormalized": "111",
+    "name": "Kaury 111 Pack x 3 Vedetina",
+    "description": "Pack x3 Vedetina de algodón",
+    "category": "corseteria",
+    "catalogPage": 19,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 19,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-019.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Gris melange",
+      "Rosa vintage",
+      "Lila"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Gris melange",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Rosa vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Lila",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 8154,
+    "taxPercentage": 21,
+    "costWithTax": 9866.34,
+    "commercialMargin": 70,
+    "salePrice": 16772.778,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-142",
+    "slug": "kaury-142-pack-x3-micro-cola-less-de-algodon-estam",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "142",
+    "codeNormalized": "142",
+    "name": "Kaury 142",
+    "description": "Pack x3 Micro cola less de algodón estampado",
+    "category": "corseteria",
+    "catalogPage": 19,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": null,
+    "images": [
+      {
+        "sourcePage": 19,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-019.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Gris melange",
+      "Nude"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Gris melange",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": null,
+    "taxPercentage": 21,
+    "costWithTax": null,
+    "commercialMargin": 70,
+    "salePrice": null,
+    "promotionalPrice": null,
+    "priceStatus": "pending",
+    "stockStatus": "unknown",
+    "matchingStatus": "not-found",
+    "confidence": 0.2,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "kaury-143",
+    "slug": "kaury-143-pack-x3-cola-less-regulable-de-algodon-e",
+    "brandOriginal": "Kaury",
+    "brandNormalized": "kaury",
+    "codeOriginal": "143",
+    "codeNormalized": "143",
+    "name": "KAURY 143",
+    "description": "Pack x3 Cola less regulable de algodón estampado",
+    "category": "corseteria",
+    "catalogPage": 19,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 19,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-019.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Gris melange",
+      "Nude"
+    ],
+    "variants": [
+      {
+        "size": "Único",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Gris melange",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "Único",
+        "color": "Nude",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 9568,
+    "taxPercentage": 21,
+    "costWithTax": 11577.279999999999,
+    "commercialMargin": 70,
+    "salePrice": 19681.375999999997,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público."
+    ],
+    "active": true,
+    "packPresentation": "PACK X3"
+  },
+  {
+    "id": "avril-morena-1001",
+    "slug": "avril-morena-1001-conjunto-de-puntilla-corpino-triangulit",
+    "brandOriginal": "Avril Morena",
+    "brandNormalized": "avril-morena",
+    "codeOriginal": "1001",
+    "codeNormalized": "1001",
+    "name": "AVRIL MORENA 1001",
+    "description": "Conjunto de puntilla, corpiño triangulito. Cola less regulable.",
+    "category": "corseteria",
+    "catalogPage": 20,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 20,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-020.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa Vintage"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Rosa Vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Rosa Vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Rosa Vintage",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Rosa Vintage",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 6490,
+    "taxPercentage": 21,
+    "costWithTax": 7852.9,
+    "commercialMargin": 70,
+    "salePrice": 13349.929999999998,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público.",
+      "Talles y colores completados literalmente desde página impresa 20."
+    ],
+    "active": true
+  },
+  {
+    "id": "avril-morena-1004",
+    "slug": "avril-morena-1004-conjunto-de-encaje-corpino-triangulito",
+    "brandOriginal": "Avril Morena",
+    "brandNormalized": "avril-morena",
+    "codeOriginal": "1004",
+    "codeNormalized": "1004",
+    "name": "AVRIL MORENA 1004",
+    "description": "Conjunto de encaje, corpiño triangulito. Cola less.",
+    "category": "corseteria",
+    "catalogPage": 20,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 20,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-020.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 6074,
+    "taxPercentage": 21,
+    "costWithTax": 7349.54,
+    "commercialMargin": 70,
+    "salePrice": 12494.217999999999,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público.",
+      "Talles y colores completados literalmente desde página impresa 20."
+    ],
+    "active": true
+  },
+  {
+    "id": "avril-morena-1016",
+    "slug": "avril-morena-1016-conjunto-de-puntilla-con-aro-cola-less",
+    "brandOriginal": "Avril Morena",
+    "brandNormalized": "avril-morena",
+    "codeOriginal": "1016",
+    "codeNormalized": "1016",
+    "name": "AVRIL MORENA 1016",
+    "description": "Conjunto de puntilla con aro. Cola less.",
+    "category": "corseteria",
+    "catalogPage": 20,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 20,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-020.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rojo"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 8237,
+    "taxPercentage": 21,
+    "costWithTax": 9966.77,
+    "commercialMargin": 70,
+    "salePrice": 16943.509000000002,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público.",
+      "Talles y colores completados literalmente desde página impresa 20."
+    ],
+    "active": true
+  },
+  {
+    "id": "avril-morena-6000",
+    "slug": "avril-morena-6000-conjunto-de-tul-corpino-triangulito-co",
+    "brandOriginal": "Avril Morena",
+    "brandNormalized": "avril-morena",
+    "codeOriginal": "6000",
+    "codeNormalized": "6000",
+    "name": "AVRIL MORENA 6000",
+    "description": "Conjunto de tul, corpiño triangulito. Cola less regulable.",
+    "category": "corseteria",
+    "catalogPage": 20,
+    "catalogSource": "INV 2026_compressed (1).pdf",
+    "priceSource": "Lista Besol 29062026",
+    "images": [
+      {
+        "sourcePage": 20,
+        "sourceFile": "INV 2026_compressed (1).pdf",
+        "path": "/catalog/pages/page-020.png",
+        "type": "official-catalog",
+        "verified": false
+      }
+    ],
+    "sizes": [
+      "85",
+      "90",
+      "95",
+      "100"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rojo"
+    ],
+    "variants": [
+      {
+        "size": "85",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "85",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "90",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "95",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Blanco",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Negro",
+        "stockStatus": "unknown"
+      },
+      {
+        "size": "100",
+        "color": "Rojo",
+        "stockStatus": "unknown"
+      }
+    ],
+    "costWithoutTax": 5658,
+    "taxPercentage": 21,
+    "costWithTax": 6846.179999999999,
+    "commercialMargin": 70,
+    "salePrice": 11638.506,
+    "promotionalPrice": null,
+    "priceStatus": "calculated",
+    "stockStatus": "unknown",
+    "matchingStatus": "exact",
+    "confidence": 0.98,
+    "reviewNotes": [
+      "Imagen a nivel de página (sin recorte individual verificado).",
+      "IVA y margen comercial no definidos: no publicar costo como precio de venta.",
+      "Costo sin IVA cruzado desde lista (exact). No mostrado como precio público.",
+      "Talles y colores completados literalmente desde página impresa 20."
+    ],
+    "active": true
+  }
+]

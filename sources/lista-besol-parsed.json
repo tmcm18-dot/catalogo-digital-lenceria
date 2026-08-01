@@ -1,0 +1,6528 @@
+{
+  "totalRows": 904,
+  "brandsCount": 47,
+  "brands": [
+    "Acrobata",
+    "Almendra",
+    "ARETHA",
+    "AVRIL MORENA",
+    "B&K UNDERWEAR",
+    "BAKHOU",
+    "BAKHOU SALE",
+    "BELEN",
+    "BERLIN",
+    "Brigitte",
+    "CAURI",
+    "CHILL OUT",
+    "COCOT MEDIAS",
+    "Cocot Sale",
+    "CORAMINA",
+    "CRIS LATINA",
+    "DOLCISIMA",
+    "Dufour",
+    "Elemento Medias",
+    "FLOYD",
+    "FRASHE",
+    "GABELA",
+    "Jaia Pantuflas",
+    "Kaury",
+    "Kolper",
+    "LARA",
+    "LENCATEX",
+    "LODY MEN",
+    "MAIA",
+    "Marcela Koury",
+    "MAREY",
+    "MAXIMA",
+    "MELIFERA",
+    "MOZIONE",
+    "SAYKA",
+    "Sexy Lali",
+    "SHEDYL",
+    "SIGRY",
+    "SOPINK",
+    "SOPINK CORSETERIA",
+    "TAKKI",
+    "TIENTO",
+    "TRENDA",
+    "TRUA",
+    "UAILEE",
+    "Vintage",
+    "Yewel"
+  ],
+  "withPrice": 904,
+  "sample": [
+    {
+      "marca": "Acrobata",
+      "codigo": "Acrobata 5048",
+      "nombre": "Acrobata 5048 Bóxer Bragueta Algodón y Lycra Combinado",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "Acrobata 5051",
+      "nombre": "Acrobata 5051 Bóxer Algodón y Lycra Liso",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "Acrobata 5086",
+      "nombre": "Acrobata 5086 Bóxer Liso Algodón y Lycra",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "Acrobata 5087",
+      "nombre": "Acrobata 5087 Bóxer Algodón y Lycra Liso",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "ACROBATA 5123",
+      "nombre": "ACROBATA 5123 Bóxer Algodón y Lycra",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "ACROBATA 5128",
+      "nombre": "ACROBATA 5128",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "ACROBATA 5131",
+      "nombre": "ACROBATA 5131",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "ACROBATA 5205",
+      "nombre": "ACROBATA 5205",
+      "precioRaw": "$6.323,00",
+      "costWithoutTax": 6323
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "ACROBATA ACRO1",
+      "nombre": "ACROBATA ACRO1",
+      "precioRaw": "$19.635,00",
+      "costWithoutTax": 19635
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "Acrobata ACRO9",
+      "nombre": "Acrobata ACRO9 Bóxer Algodón y Lycra Monocromo",
+      "precioRaw": "$19.386,00",
+      "costWithoutTax": 19386
+    },
+    {
+      "marca": "Almendra",
+      "codigo": "ALMENDRA 116",
+      "nombre": "ALMENDRA 116",
+      "precioRaw": "$832,00",
+      "costWithoutTax": 832
+    },
+    {
+      "marca": "Almendra",
+      "codigo": "ALMENDRA 2",
+      "nombre": "ALMENDRA 2",
+      "precioRaw": "$749,00",
+      "costWithoutTax": 749
+    },
+    {
+      "marca": "Almendra",
+      "codigo": "ALMENDRA 203",
+      "nombre": "ALMENDRA 203",
+      "precioRaw": "$749,00",
+      "costWithoutTax": 749
+    },
+    {
+      "marca": "Almendra",
+      "codigo": "ALMENDRA 407",
+      "nombre": "ALMENDRA 407",
+      "precioRaw": "$4.410,00",
+      "costWithoutTax": 4410
+    },
+    {
+      "marca": "Almendra",
+      "codigo": "ALMENDRA 5",
+      "nombre": "ALMENDRA 5",
+      "precioRaw": "$915,00",
+      "costWithoutTax": 915
+    }
+  ],
+  "lastSample": [
+    {
+      "marca": "Yewel",
+      "codigo": "Yewel 6040",
+      "nombre": "Yewel 6040 Conjunto de Aro Puntilla y Less",
+      "precioRaw": "$10.150,00",
+      "costWithoutTax": 10150
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "Yewel 6050",
+      "nombre": "Yewel 6050",
+      "precioRaw": "$10.733,00",
+      "costWithoutTax": 10733
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 9",
+      "nombre": "YEWEL 9",
+      "precioRaw": "$5.990,00",
+      "costWithoutTax": 5990
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "Yewel 6050",
+      "nombre": "Yewel 6050",
+      "precioRaw": "$10.733,00",
+      "costWithoutTax": 10733
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 9",
+      "nombre": "YEWEL 9",
+      "precioRaw": "$5.990,00",
+      "costWithoutTax": 5990
+    }
+  ],
+  "rows": [
+    {
+      "marca": "Acrobata",
+      "codigo": "Acrobata 5048",
+      "nombre": "Acrobata 5048 Bóxer Bragueta Algodón y Lycra Combinado",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "Acrobata 5051",
+      "nombre": "Acrobata 5051 Bóxer Algodón y Lycra Liso",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "Acrobata 5086",
+      "nombre": "Acrobata 5086 Bóxer Liso Algodón y Lycra",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "Acrobata 5087",
+      "nombre": "Acrobata 5087 Bóxer Algodón y Lycra Liso",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "ACROBATA 5123",
+      "nombre": "ACROBATA 5123 Bóxer Algodón y Lycra",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "ACROBATA 5128",
+      "nombre": "ACROBATA 5128",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "ACROBATA 5131",
+      "nombre": "ACROBATA 5131",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "ACROBATA 5205",
+      "nombre": "ACROBATA 5205",
+      "precioRaw": "$6.323,00",
+      "costWithoutTax": 6323
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "ACROBATA ACRO1",
+      "nombre": "ACROBATA ACRO1",
+      "precioRaw": "$19.635,00",
+      "costWithoutTax": 19635
+    },
+    {
+      "marca": "Acrobata",
+      "codigo": "Acrobata ACRO9",
+      "nombre": "Acrobata ACRO9 Bóxer Algodón y Lycra Monocromo",
+      "precioRaw": "$19.386,00",
+      "costWithoutTax": 19386
+    },
+    {
+      "marca": "Almendra",
+      "codigo": "ALMENDRA 116",
+      "nombre": "ALMENDRA 116",
+      "precioRaw": "$832,00",
+      "costWithoutTax": 832
+    },
+    {
+      "marca": "Almendra",
+      "codigo": "ALMENDRA 2",
+      "nombre": "ALMENDRA 2",
+      "precioRaw": "$749,00",
+      "costWithoutTax": 749
+    },
+    {
+      "marca": "Almendra",
+      "codigo": "ALMENDRA 203",
+      "nombre": "ALMENDRA 203",
+      "precioRaw": "$749,00",
+      "costWithoutTax": 749
+    },
+    {
+      "marca": "Almendra",
+      "codigo": "ALMENDRA 407",
+      "nombre": "ALMENDRA 407",
+      "precioRaw": "$4.410,00",
+      "costWithoutTax": 4410
+    },
+    {
+      "marca": "Almendra",
+      "codigo": "ALMENDRA 5",
+      "nombre": "ALMENDRA 5",
+      "precioRaw": "$915,00",
+      "costWithoutTax": 915
+    },
+    {
+      "marca": "ARETHA",
+      "codigo": "ARETHA 1270",
+      "nombre": "ARETHA 1270",
+      "precioRaw": "$4.410,00",
+      "costWithoutTax": 4410
+    },
+    {
+      "marca": "ARETHA",
+      "codigo": "ARETHA 1271",
+      "nombre": "ARETHA 1271",
+      "precioRaw": "$4.410,00",
+      "costWithoutTax": 4410
+    },
+    {
+      "marca": "ARETHA",
+      "codigo": "ARETHA 1391",
+      "nombre": "ARETHA 1391",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "ARETHA",
+      "codigo": "ARETHA 1392",
+      "nombre": "ARETHA 1392",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "ARETHA",
+      "codigo": "ARETHA 1393",
+      "nombre": "ARETHA 1393",
+      "precioRaw": "$4.826,00",
+      "costWithoutTax": 4826
+    },
+    {
+      "marca": "ARETHA",
+      "codigo": "ARETHA 555",
+      "nombre": "ARETHA 555",
+      "precioRaw": "$8.154,00",
+      "costWithoutTax": 8154
+    },
+    {
+      "marca": "ARETHA",
+      "codigo": "ARETHA 605",
+      "nombre": "ARETHA 605",
+      "precioRaw": "$4.826,00",
+      "costWithoutTax": 4826
+    },
+    {
+      "marca": "ARETHA",
+      "codigo": "ARETHA 607",
+      "nombre": "ARETHA 607",
+      "precioRaw": "$7.488,00",
+      "costWithoutTax": 7488
+    },
+    {
+      "marca": "ARETHA",
+      "codigo": "ARETHA 633",
+      "nombre": "ARETHA 633",
+      "precioRaw": "$5.242,00",
+      "costWithoutTax": 5242
+    },
+    {
+      "marca": "ARETHA",
+      "codigo": "ARETHA 643",
+      "nombre": "ARETHA 643",
+      "precioRaw": "$8.154,00",
+      "costWithoutTax": 8154
+    },
+    {
+      "marca": "AVRIL MORENA",
+      "codigo": "AVRIL MORENA 1001",
+      "nombre": "AVRIL MORENA 1001",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "AVRIL MORENA",
+      "codigo": "AVRIL MORENA 1004",
+      "nombre": "AVRIL MORENA 1004",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "AVRIL MORENA",
+      "codigo": "AVRIL MORENA 1011",
+      "nombre": "AVRIL MORENA 1011",
+      "precioRaw": "$7.322,00",
+      "costWithoutTax": 7322
+    },
+    {
+      "marca": "AVRIL MORENA",
+      "codigo": "AVRIL MORENA 1016",
+      "nombre": "AVRIL MORENA 1016",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "AVRIL MORENA",
+      "codigo": "AVRIL MORENA 2013",
+      "nombre": "AVRIL MORENA 2013",
+      "precioRaw": "$6.406,00",
+      "costWithoutTax": 6406
+    },
+    {
+      "marca": "AVRIL MORENA",
+      "codigo": "AVRIL MORENA 2016",
+      "nombre": "AVRIL MORENA 2016",
+      "precioRaw": "$7.738,00",
+      "costWithoutTax": 7738
+    },
+    {
+      "marca": "AVRIL MORENA",
+      "codigo": "AVRIL MORENA 3008",
+      "nombre": "AVRIL MORENA 3008",
+      "precioRaw": "$10.400,00",
+      "costWithoutTax": 10400
+    },
+    {
+      "marca": "AVRIL MORENA",
+      "codigo": "AVRIL MORENA 3009",
+      "nombre": "AVRIL MORENA 3009 Conjunto Taza Triangulito y Vedetina",
+      "precioRaw": "$9.901,00",
+      "costWithoutTax": 9901
+    },
+    {
+      "marca": "AVRIL MORENA",
+      "codigo": "AVRIL MORENA 3021",
+      "nombre": "AVRIL MORENA 3021",
+      "precioRaw": "$10.483,00",
+      "costWithoutTax": 10483
+    },
+    {
+      "marca": "AVRIL MORENA",
+      "codigo": "AVRIL MORENA 3026",
+      "nombre": "AVRIL MORENA 3026",
+      "precioRaw": "$9.235,00",
+      "costWithoutTax": 9235
+    },
+    {
+      "marca": "AVRIL MORENA",
+      "codigo": "AVRIL MORENA 304",
+      "nombre": "AVRIL MORENA 304",
+      "precioRaw": "$8.653,00",
+      "costWithoutTax": 8653
+    },
+    {
+      "marca": "AVRIL MORENA",
+      "codigo": "AVRIL MORENA 6000",
+      "nombre": "AVRIL MORENA 6000",
+      "precioRaw": "$5.658,00",
+      "costWithoutTax": 5658
+    },
+    {
+      "marca": "B&K UNDERWEAR",
+      "codigo": "B&K 5000",
+      "nombre": "B&K 5000",
+      "precioRaw": "$7.488,00",
+      "costWithoutTax": 7488
+    },
+    {
+      "marca": "B&K UNDERWEAR",
+      "codigo": "B&K 5100",
+      "nombre": "B&K 5100",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "B&K UNDERWEAR",
+      "codigo": "B&K 5200",
+      "nombre": "B&K 5200",
+      "precioRaw": "$8.486,00",
+      "costWithoutTax": 8486
+    },
+    {
+      "marca": "B&K UNDERWEAR",
+      "codigo": "B&K 5300",
+      "nombre": "B&K 5300",
+      "precioRaw": "$7.987,00",
+      "costWithoutTax": 7987
+    },
+    {
+      "marca": "B&K UNDERWEAR",
+      "codigo": "B&K 5400",
+      "nombre": "B&K 5400",
+      "precioRaw": "$8.819,00",
+      "costWithoutTax": 8819
+    },
+    {
+      "marca": "B&K UNDERWEAR",
+      "codigo": "B&K 5500",
+      "nombre": "B&K 5500",
+      "precioRaw": "$5.907,00",
+      "costWithoutTax": 5907
+    },
+    {
+      "marca": "B&K UNDERWEAR",
+      "codigo": "B&K 5700",
+      "nombre": "B&K 5700",
+      "precioRaw": "$6.157,00",
+      "costWithoutTax": 6157
+    },
+    {
+      "marca": "B&K UNDERWEAR",
+      "codigo": "B&K 6200",
+      "nombre": "B&K 6200",
+      "precioRaw": "$7.488,00",
+      "costWithoutTax": 7488
+    },
+    {
+      "marca": "B&K UNDERWEAR",
+      "codigo": "B&K 8100",
+      "nombre": "B&K 8100",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "B&K UNDERWEAR",
+      "codigo": "B&K 8300",
+      "nombre": "B&K 8300",
+      "precioRaw": "$7.987,00",
+      "costWithoutTax": 7987
+    },
+    {
+      "marca": "B&K UNDERWEAR",
+      "codigo": "B&K 9820",
+      "nombre": "B&K 9820",
+      "precioRaw": "$9.069,00",
+      "costWithoutTax": 9069
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 1008",
+      "nombre": "BAKHOU 1008",
+      "precioRaw": "$5.824,00",
+      "costWithoutTax": 5824
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 1900",
+      "nombre": "BAKHOU 1900",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 1901",
+      "nombre": "BAKHOU 1901",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 1902",
+      "nombre": "BAKHOU 1902",
+      "precioRaw": "$5.990,00",
+      "costWithoutTax": 5990
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 2000",
+      "nombre": "BAKHOU 2000",
+      "precioRaw": "$6.406,00",
+      "costWithoutTax": 6406
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 2003",
+      "nombre": "BAKHOU 2003",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 2005",
+      "nombre": "BAKHOU 2005",
+      "precioRaw": "$6.240,00",
+      "costWithoutTax": 6240
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 2008",
+      "nombre": "BAKHOU 2008",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 2012",
+      "nombre": "BAKHOU 2012",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 2017",
+      "nombre": "BAKHOU 2017",
+      "precioRaw": "$6.240,00",
+      "costWithoutTax": 6240
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 2018",
+      "nombre": "BAKHOU 2018",
+      "precioRaw": "$6.240,00",
+      "costWithoutTax": 6240
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 2022",
+      "nombre": "BAKHOU 2022",
+      "precioRaw": "$6.989,00",
+      "costWithoutTax": 6989
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 2023",
+      "nombre": "BAKHOU 2023",
+      "precioRaw": "$6.739,00",
+      "costWithoutTax": 6739
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 2103",
+      "nombre": "BAKHOU 2103",
+      "precioRaw": "$6.906,00",
+      "costWithoutTax": 6906
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 4022",
+      "nombre": "BAKHOU 4022",
+      "precioRaw": "$4.243,00",
+      "costWithoutTax": 4243
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 4041",
+      "nombre": "BAKHOU 4041",
+      "precioRaw": "$4.243,00",
+      "costWithoutTax": 4243
+    },
+    {
+      "marca": "BAKHOU",
+      "codigo": "BAKHOU 4045",
+      "nombre": "BAKHOU 4045",
+      "precioRaw": "$4.243,00",
+      "costWithoutTax": 4243
+    },
+    {
+      "marca": "BAKHOU SALE",
+      "codigo": "BAKHOU SALE 3029",
+      "nombre": "BAKHOU SALE 3029",
+      "precioRaw": "$4.659,00",
+      "costWithoutTax": 4659
+    },
+    {
+      "marca": "BAKHOU SALE",
+      "codigo": "BAKHOU SALE 3039",
+      "nombre": "BAKHOU SALE 3039",
+      "precioRaw": "$5.325,00",
+      "costWithoutTax": 5325
+    },
+    {
+      "marca": "BAKHOU SALE",
+      "codigo": "BAKHOU SALE 3049",
+      "nombre": "BAKHOU SALE 3049",
+      "precioRaw": "$4.160,00",
+      "costWithoutTax": 4160
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 1620",
+      "nombre": "BELEN 1620",
+      "precioRaw": "$7.571,00",
+      "costWithoutTax": 7571
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 1640",
+      "nombre": "BELEN 1640",
+      "precioRaw": "$6.157,00",
+      "costWithoutTax": 6157
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 1650",
+      "nombre": "BELEN 1650",
+      "precioRaw": "$7.405,00",
+      "costWithoutTax": 7405
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 1660",
+      "nombre": "BELEN 1660",
+      "precioRaw": "$4.243,00",
+      "costWithoutTax": 4243
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 3710",
+      "nombre": "BELEN 3710",
+      "precioRaw": "$10.650,00",
+      "costWithoutTax": 10650
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 3720",
+      "nombre": "BELEN 3720",
+      "precioRaw": "$13.146,00",
+      "costWithoutTax": 13146
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 3728",
+      "nombre": "BELEN 3728",
+      "precioRaw": "$13.312,00",
+      "costWithoutTax": 13312
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 3729",
+      "nombre": "BELEN 3729",
+      "precioRaw": "$12.230,00",
+      "costWithoutTax": 12230
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 4143",
+      "nombre": "BELEN 4143",
+      "precioRaw": "$13.146,00",
+      "costWithoutTax": 13146
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 4190",
+      "nombre": "BELEN 4190",
+      "precioRaw": "$12.646,00",
+      "costWithoutTax": 12646
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 4192",
+      "nombre": "BELEN 4192",
+      "precioRaw": "$13.146,00",
+      "costWithoutTax": 13146
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 4198",
+      "nombre": "BELEN 4198",
+      "precioRaw": "$14.477,00",
+      "costWithoutTax": 14477
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 6024",
+      "nombre": "BELEN 6024",
+      "precioRaw": "$10.400,00",
+      "costWithoutTax": 10400
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 6076",
+      "nombre": "BELEN 6076",
+      "precioRaw": "$10.816,00",
+      "costWithoutTax": 10816
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 6079",
+      "nombre": "BELEN 6079",
+      "precioRaw": "$10.650,00",
+      "costWithoutTax": 10650
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 6085",
+      "nombre": "BELEN 6085",
+      "precioRaw": "$11.898,00",
+      "costWithoutTax": 11898
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 7210",
+      "nombre": "BELEN 7210",
+      "precioRaw": "$7.738,00",
+      "costWithoutTax": 7738
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 7300",
+      "nombre": "BELEN 7300",
+      "precioRaw": "$10.400,00",
+      "costWithoutTax": 10400
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 8210",
+      "nombre": "BELEN 8210",
+      "precioRaw": "$10.483,00",
+      "costWithoutTax": 10483
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 8450",
+      "nombre": "BELEN 8450",
+      "precioRaw": "$7.571,00",
+      "costWithoutTax": 7571
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 8540",
+      "nombre": "BELEN 8540",
+      "precioRaw": "$7.987,00",
+      "costWithoutTax": 7987
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 8675",
+      "nombre": "BELEN 8675",
+      "precioRaw": "$9.152,00",
+      "costWithoutTax": 9152
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 8765",
+      "nombre": "BELEN 8765",
+      "precioRaw": "$13.478,00",
+      "costWithoutTax": 13478
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 9205",
+      "nombre": "BELEN 9205",
+      "precioRaw": "$11.814,00",
+      "costWithoutTax": 11814
+    },
+    {
+      "marca": "BELEN",
+      "codigo": "BELEN 9210",
+      "nombre": "BELEN 9210",
+      "precioRaw": "$11.482,00",
+      "costWithoutTax": 11482
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 500",
+      "nombre": "BERLIN 500",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 540",
+      "nombre": "BERLIN 540",
+      "precioRaw": "$7.571,00",
+      "costWithoutTax": 7571
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 580",
+      "nombre": "BERLIN 580",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 581",
+      "nombre": "BERLIN 581",
+      "precioRaw": "$8.570,00",
+      "costWithoutTax": 8570
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 600",
+      "nombre": "BERLIN 600",
+      "precioRaw": "$5.907,00",
+      "costWithoutTax": 5907
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 620",
+      "nombre": "BERLIN 620",
+      "precioRaw": "$6.240,00",
+      "costWithoutTax": 6240
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 621",
+      "nombre": "BERLIN 621",
+      "precioRaw": "$6.906,00",
+      "costWithoutTax": 6906
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 622",
+      "nombre": "BERLIN 622",
+      "precioRaw": "$6.406,00",
+      "costWithoutTax": 6406
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 623",
+      "nombre": "BERLIN 623",
+      "precioRaw": "$7.238,00",
+      "costWithoutTax": 7238
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 630",
+      "nombre": "BERLIN 630",
+      "precioRaw": "$6.906,00",
+      "costWithoutTax": 6906
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 6301",
+      "nombre": "BERLIN 6301",
+      "precioRaw": "$7.904,00",
+      "costWithoutTax": 7904
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 640",
+      "nombre": "BERLIN 640",
+      "precioRaw": "$6.573,00",
+      "costWithoutTax": 6573
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 680",
+      "nombre": "BERLIN 680",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "BERLIN",
+      "codigo": "BERLIN 681",
+      "nombre": "BERLIN 681",
+      "precioRaw": "$7.738,00",
+      "costWithoutTax": 7738
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 1602",
+      "nombre": "BRIGITTE 1602",
+      "precioRaw": "$15.309,00",
+      "costWithoutTax": 15309
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 1609",
+      "nombre": "BRIGITTE 1609",
+      "precioRaw": "$16.474,00",
+      "costWithoutTax": 16474
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 1632",
+      "nombre": "BRIGITTE 1632",
+      "precioRaw": "$16.973,00",
+      "costWithoutTax": 16973
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 1637",
+      "nombre": "BRIGITTE 1637",
+      "precioRaw": "$17.638,00",
+      "costWithoutTax": 17638
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 1700",
+      "nombre": "BRIGITTE 1700",
+      "precioRaw": "$8.486,00",
+      "costWithoutTax": 8486
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 1708",
+      "nombre": "BRIGITTE 1708",
+      "precioRaw": "$11.482,00",
+      "costWithoutTax": 11482
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 1710",
+      "nombre": "BRIGITTE 1710",
+      "precioRaw": "$8.736,00",
+      "costWithoutTax": 8736
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 1712",
+      "nombre": "BRIGITTE 1712",
+      "precioRaw": "$10.982,00",
+      "costWithoutTax": 10982
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 2140",
+      "nombre": "BRIGITTE 2140",
+      "precioRaw": "$16.474,00",
+      "costWithoutTax": 16474
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 2200",
+      "nombre": "BRIGITTE 2200",
+      "precioRaw": "$12.314,00",
+      "costWithoutTax": 12314
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 2417",
+      "nombre": "BRIGITTE 2417",
+      "precioRaw": "$15.725,00",
+      "costWithoutTax": 15725
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 2440",
+      "nombre": "BRIGITTE 2440",
+      "precioRaw": "$13.811,00",
+      "costWithoutTax": 13811
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 2444",
+      "nombre": "BRIGITTE 2444",
+      "precioRaw": "$13.811,00",
+      "costWithoutTax": 13811
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4100",
+      "nombre": "BRIGITTE 4100",
+      "precioRaw": "$9.152,00",
+      "costWithoutTax": 9152
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4102",
+      "nombre": "BRIGITTE 4102",
+      "precioRaw": "$9.235,00",
+      "costWithoutTax": 9235
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4104",
+      "nombre": "BRIGITTE 4104",
+      "precioRaw": "$9.651,00",
+      "costWithoutTax": 9651
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4112",
+      "nombre": "BRIGITTE 4112",
+      "precioRaw": "$11.149,00",
+      "costWithoutTax": 11149
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4118",
+      "nombre": "BRIGITTE 4118",
+      "precioRaw": "$4.992,00",
+      "costWithoutTax": 4992
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4200",
+      "nombre": "BRIGITTE 4200",
+      "precioRaw": "$11.482,00",
+      "costWithoutTax": 11482
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4202",
+      "nombre": "BRIGITTE 4202",
+      "precioRaw": "$11.482,00",
+      "costWithoutTax": 11482
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4204",
+      "nombre": "BRIGITTE 4204",
+      "precioRaw": "$11.482,00",
+      "costWithoutTax": 11482
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4206",
+      "nombre": "BRIGITTE 4206",
+      "precioRaw": "$11.482,00",
+      "costWithoutTax": 11482
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4208",
+      "nombre": "BRIGITTE 4208",
+      "precioRaw": "$11.482,00",
+      "costWithoutTax": 11482
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4314",
+      "nombre": "BRIGITTE 4314",
+      "precioRaw": "$10.400,00",
+      "costWithoutTax": 10400
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4316",
+      "nombre": "BRIGITTE 4316",
+      "precioRaw": "$10.899,00",
+      "costWithoutTax": 10899
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 4320",
+      "nombre": "BRIGITTE 4320",
+      "precioRaw": "$9.818,00",
+      "costWithoutTax": 9818
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 604",
+      "nombre": "BRIGITTE 604",
+      "precioRaw": "$10.566,00",
+      "costWithoutTax": 10566
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 638",
+      "nombre": "BRIGITTE 638",
+      "precioRaw": "$10.400,00",
+      "costWithoutTax": 10400
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 705",
+      "nombre": "BRIGITTE 705",
+      "precioRaw": "$9.984,00",
+      "costWithoutTax": 9984
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 707",
+      "nombre": "BRIGITTE 707",
+      "precioRaw": "$9.651,00",
+      "costWithoutTax": 9651
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 763",
+      "nombre": "BRIGITTE 763",
+      "precioRaw": "$14.560,00",
+      "costWithoutTax": 14560
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 764",
+      "nombre": "BRIGITTE 764",
+      "precioRaw": "$14.810,00",
+      "costWithoutTax": 14810
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE 800",
+      "nombre": "BRIGITTE 800",
+      "precioRaw": "$8.819,00",
+      "costWithoutTax": 8819
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE B1",
+      "nombre": "BRIGITTE B1",
+      "precioRaw": "$11.482,00",
+      "costWithoutTax": 11482
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE B15",
+      "nombre": "BRIGITTE B15",
+      "precioRaw": "$16.474,00",
+      "costWithoutTax": 16474
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE B67",
+      "nombre": "BRIGITTE B67",
+      "precioRaw": "$15.558,00",
+      "costWithoutTax": 15558
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE B8",
+      "nombre": "BRIGITTE B8",
+      "precioRaw": "$15.558,00",
+      "costWithoutTax": 15558
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE B9",
+      "nombre": "BRIGITTE B9",
+      "precioRaw": "$14.643,00",
+      "costWithoutTax": 14643
+    },
+    {
+      "marca": "Brigitte",
+      "codigo": "BRIGITTE G5",
+      "nombre": "BRIGITTE G5",
+      "precioRaw": "$18.554,00",
+      "costWithoutTax": 18554
+    },
+    {
+      "marca": "CAURI",
+      "codigo": "CAURI 5000",
+      "nombre": "CAURI 5000",
+      "precioRaw": "$6.989,00",
+      "costWithoutTax": 6989
+    },
+    {
+      "marca": "CAURI",
+      "codigo": "CAURI 5001",
+      "nombre": "CAURI 5001",
+      "precioRaw": "$8.486,00",
+      "costWithoutTax": 8486
+    },
+    {
+      "marca": "CAURI",
+      "codigo": "CAURI 5002",
+      "nombre": "CAURI 5002",
+      "precioRaw": "$8.819,00",
+      "costWithoutTax": 8819
+    },
+    {
+      "marca": "CAURI",
+      "codigo": "CAURI 5004",
+      "nombre": "CAURI 5004",
+      "precioRaw": "$5.075,00",
+      "costWithoutTax": 5075
+    },
+    {
+      "marca": "CAURI",
+      "codigo": "CAURI 5005",
+      "nombre": "CAURI 5005",
+      "precioRaw": "$4.742,00",
+      "costWithoutTax": 4742
+    },
+    {
+      "marca": "CAURI",
+      "codigo": "CAURI 5006",
+      "nombre": "CAURI 5006",
+      "precioRaw": "$5.491,00",
+      "costWithoutTax": 5491
+    },
+    {
+      "marca": "CAURI",
+      "codigo": "CAURI 5007",
+      "nombre": "CAURI 5007",
+      "precioRaw": "$8.570,00",
+      "costWithoutTax": 8570
+    },
+    {
+      "marca": "CAURI",
+      "codigo": "CAURI 5008",
+      "nombre": "CAURI 5008",
+      "precioRaw": "$10.234,00",
+      "costWithoutTax": 10234
+    },
+    {
+      "marca": "CHILL OUT",
+      "codigo": "CHILL OUT 101",
+      "nombre": "CHILL OUT 101",
+      "precioRaw": "$24.794,00",
+      "costWithoutTax": 24794
+    },
+    {
+      "marca": "CHILL OUT",
+      "codigo": "CHILL OUT 105",
+      "nombre": "CHILL OUT 105",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "CHILL OUT",
+      "codigo": "CHILL OUT 106",
+      "nombre": "CHILL OUT 106",
+      "precioRaw": "$6.989,00",
+      "costWithoutTax": 6989
+    },
+    {
+      "marca": "CHILL OUT",
+      "codigo": "CHILL OUT 107",
+      "nombre": "CHILL OUT 107",
+      "precioRaw": "$10.067,00",
+      "costWithoutTax": 10067
+    },
+    {
+      "marca": "CHILL OUT",
+      "codigo": "CHILL OUT 108",
+      "nombre": "CHILL OUT 108",
+      "precioRaw": "$10.067,00",
+      "costWithoutTax": 10067
+    },
+    {
+      "marca": "CHILL OUT",
+      "codigo": "CHILL OUT 161",
+      "nombre": "CHILL OUT 161",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "CHILL OUT",
+      "codigo": "CHILL OUT 171",
+      "nombre": "CHILL OUT 171",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "CHILL OUT",
+      "codigo": "CHILL OUT 184",
+      "nombre": "CHILL OUT 184",
+      "precioRaw": "$16.806,00",
+      "costWithoutTax": 16806
+    },
+    {
+      "marca": "COCOT MEDIAS",
+      "codigo": "COCOT MED 1002",
+      "nombre": "COCOT MEDIAS 1002",
+      "precioRaw": "$2.413,00",
+      "costWithoutTax": 2413
+    },
+    {
+      "marca": "COCOT MEDIAS",
+      "codigo": "COCOT MED 1053",
+      "nombre": "COCOT MED 1053",
+      "precioRaw": "$2.746,00",
+      "costWithoutTax": 2746
+    },
+    {
+      "marca": "COCOT MEDIAS",
+      "codigo": "COCOT MED 3336",
+      "nombre": "COCOT MED 3336",
+      "precioRaw": "$2.246,00",
+      "costWithoutTax": 2246
+    },
+    {
+      "marca": "COCOT MEDIAS",
+      "codigo": "COCOT MED 420",
+      "nombre": "COCOT MED 420",
+      "precioRaw": "$2.246,00",
+      "costWithoutTax": 2246
+    },
+    {
+      "marca": "COCOT MEDIAS",
+      "codigo": "COCOT MED 5150",
+      "nombre": "COCOT MED 5150",
+      "precioRaw": "$4.659,00",
+      "costWithoutTax": 4659
+    },
+    {
+      "marca": "COCOT MEDIAS",
+      "codigo": "COCOT MED 72",
+      "nombre": "COCOT MED 72",
+      "precioRaw": "$6.240,00",
+      "costWithoutTax": 6240
+    },
+    {
+      "marca": "COCOT MEDIAS",
+      "codigo": "COCOT MED 76",
+      "nombre": "COCOT MED 76",
+      "precioRaw": "$2.995,00",
+      "costWithoutTax": 2995
+    },
+    {
+      "marca": "COCOT MEDIAS",
+      "codigo": "COCOT MED 85",
+      "nombre": "COCOT MED 85",
+      "precioRaw": "$1.581,00",
+      "costWithoutTax": 1581
+    },
+    {
+      "marca": "COCOT MEDIAS",
+      "codigo": "COCOT MED 86",
+      "nombre": "COCOT MED 86",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "COCOT MEDIAS",
+      "codigo": "COCOT MED 902",
+      "nombre": "COCOT MED 902",
+      "precioRaw": "$4.742,00",
+      "costWithoutTax": 4742
+    },
+    {
+      "marca": "Cocot Sale",
+      "codigo": "COCOT SALE 5667",
+      "nombre": "COCOT SALE 5667",
+      "precioRaw": "$5.658,00",
+      "costWithoutTax": 5658
+    },
+    {
+      "marca": "Cocot Sale",
+      "codigo": "COCOT SALE 5842",
+      "nombre": "COCOT SALE 5842",
+      "precioRaw": "$5.658,00",
+      "costWithoutTax": 5658
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 361",
+      "nombre": "CORAMINA 361",
+      "precioRaw": "$14.061,00",
+      "costWithoutTax": 14061
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 362",
+      "nombre": "CORAMINA 362",
+      "precioRaw": "$15.309,00",
+      "costWithoutTax": 15309
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 364",
+      "nombre": "CORAMINA 364",
+      "precioRaw": "$15.642,00",
+      "costWithoutTax": 15642
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 366",
+      "nombre": "CORAMINA 366",
+      "precioRaw": "$14.810,00",
+      "costWithoutTax": 14810
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 368",
+      "nombre": "CORAMINA 368",
+      "precioRaw": "$13.645,00",
+      "costWithoutTax": 13645
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 369",
+      "nombre": "CORAMINA 369",
+      "precioRaw": "$14.310,00",
+      "costWithoutTax": 14310
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 371",
+      "nombre": "CORAMINA 371",
+      "precioRaw": "$5.242,00",
+      "costWithoutTax": 5242
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 372",
+      "nombre": "CORAMINA 372",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 373L",
+      "nombre": "CORAMINA 373L",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 377",
+      "nombre": "CORAMINA 377",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 378",
+      "nombre": "CORAMINA 378",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 379",
+      "nombre": "CORAMINA 379",
+      "precioRaw": "$6.822,00",
+      "costWithoutTax": 6822
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 380",
+      "nombre": "CORAMINA 380",
+      "precioRaw": "$6.822,00",
+      "costWithoutTax": 6822
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 461",
+      "nombre": "CORAMINA 461",
+      "precioRaw": "$14.560,00",
+      "costWithoutTax": 14560
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 462",
+      "nombre": "CORAMINA 462",
+      "precioRaw": "$14.394,00",
+      "costWithoutTax": 14394
+    },
+    {
+      "marca": "CORAMINA",
+      "codigo": "CORAMINA 466",
+      "nombre": "CORAMINA 466",
+      "precioRaw": "$22.131,00",
+      "costWithoutTax": 22131
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 1002",
+      "nombre": "CRIS LATINA 1002",
+      "precioRaw": "$7.904,00",
+      "costWithoutTax": 7904
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 1002E",
+      "nombre": "CRIS LATINA 1002E",
+      "precioRaw": "$9.069,00",
+      "costWithoutTax": 9069
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 1003",
+      "nombre": "CRIS LATINA 1003",
+      "precioRaw": "$7.405,00",
+      "costWithoutTax": 7405
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 1005",
+      "nombre": "CRIS LATINA 1005",
+      "precioRaw": "$9.069,00",
+      "costWithoutTax": 9069
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 1007",
+      "nombre": "CRIS LATINA 1007",
+      "precioRaw": "$7.322,00",
+      "costWithoutTax": 7322
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 1011",
+      "nombre": "CRIS LATINA 1011",
+      "precioRaw": "$7.904,00",
+      "costWithoutTax": 7904
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 1500",
+      "nombre": "CRIS LATINA 1500",
+      "precioRaw": "$10.317,00",
+      "costWithoutTax": 10317
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 2310",
+      "nombre": "CRIS LATINA 2310",
+      "precioRaw": "$10.982,00",
+      "costWithoutTax": 10982
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 5005",
+      "nombre": "CRIS LATINA 5005",
+      "precioRaw": "$9.901,00",
+      "costWithoutTax": 9901
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 5006",
+      "nombre": "CRIS LATINA 5006",
+      "precioRaw": "$10.650,00",
+      "costWithoutTax": 10650
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 5050",
+      "nombre": "CRIS LATINA 5050",
+      "precioRaw": "$9.901,00",
+      "costWithoutTax": 9901
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 5052",
+      "nombre": "CRIS LATINA 5052",
+      "precioRaw": "$10.483,00",
+      "costWithoutTax": 10483
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 510",
+      "nombre": "CRIS LATINA 510",
+      "precioRaw": "$2.829,00",
+      "costWithoutTax": 2829
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 520",
+      "nombre": "CRIS LATINA 520",
+      "precioRaw": "$3.411,00",
+      "costWithoutTax": 3411
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 530",
+      "nombre": "CRIS LATINA 530",
+      "precioRaw": "$3.411,00",
+      "costWithoutTax": 3411
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 6030",
+      "nombre": "CRIS LATINA 6030",
+      "precioRaw": "$11.066,00",
+      "costWithoutTax": 11066
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 6040",
+      "nombre": "CRIS LATINA 6040",
+      "precioRaw": "$9.152,00",
+      "costWithoutTax": 9152
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 610",
+      "nombre": "CRIS LATINA 610",
+      "precioRaw": "$2.829,00",
+      "costWithoutTax": 2829
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 620",
+      "nombre": "CRIS LATINA 620",
+      "precioRaw": "$3.411,00",
+      "costWithoutTax": 3411
+    },
+    {
+      "marca": "CRIS LATINA",
+      "codigo": "CRIS LATINA 630",
+      "nombre": "CRIS LATINA 630",
+      "precioRaw": "$3.411,00",
+      "costWithoutTax": 3411
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 79503",
+      "nombre": "DOLCISIMA 79503",
+      "precioRaw": "$5.242,00",
+      "costWithoutTax": 5242
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 79533",
+      "nombre": "DOLCISIMA 79533",
+      "precioRaw": "$5.242,00",
+      "costWithoutTax": 5242
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 81503",
+      "nombre": "DOLCISIMA 81503",
+      "precioRaw": "$4.326,00",
+      "costWithoutTax": 4326
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 81533",
+      "nombre": "DOLCISIMA 81533",
+      "precioRaw": "$4.326,00",
+      "costWithoutTax": 4326
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 92001",
+      "nombre": "DOLCISIMA 92001",
+      "precioRaw": "$7.654,00",
+      "costWithoutTax": 7654
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 92002",
+      "nombre": "DOLCISIMA 92002",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 92012",
+      "nombre": "DOLCISIMA 92012",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 93601",
+      "nombre": "DOLCISIMA 93601",
+      "precioRaw": "$5.242,00",
+      "costWithoutTax": 5242
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 93612",
+      "nombre": "DOLCISIMA 93612",
+      "precioRaw": "$5.658,00",
+      "costWithoutTax": 5658
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 94601",
+      "nombre": "DOLCISIMA 94601",
+      "precioRaw": "$8.070,00",
+      "costWithoutTax": 8070
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 94701",
+      "nombre": "DOLCISIMA 94701",
+      "precioRaw": "$8.070,00",
+      "costWithoutTax": 8070
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 94712",
+      "nombre": "DOLCISIMA 94712",
+      "precioRaw": "$8.070,00",
+      "costWithoutTax": 8070
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 95001",
+      "nombre": "DOLCISIMA 95001",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 95002",
+      "nombre": "DOLCISIMA 95002",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 95012",
+      "nombre": "DOLCISIMA 95012",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "DOLCISIMA",
+      "codigo": "DOLCISIMA 95212",
+      "nombre": "DOLCISIMA 95212",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "Dufour",
+      "codigo": "DUFOUR 11730",
+      "nombre": "DUFOUR 11730",
+      "precioRaw": "$6.323,00",
+      "costWithoutTax": 6323
+    },
+    {
+      "marca": "Dufour",
+      "codigo": "Dufour 12056",
+      "nombre": "Dufour 12056",
+      "precioRaw": "$3.827,00",
+      "costWithoutTax": 3827
+    },
+    {
+      "marca": "Dufour",
+      "codigo": "DUFOUR 12058",
+      "nombre": "DUFOUR 12058",
+      "precioRaw": "$4.826,00",
+      "costWithoutTax": 4826
+    },
+    {
+      "marca": "Dufour",
+      "codigo": "Dufour 12062",
+      "nombre": "Dufour 12062",
+      "precioRaw": "$3.827,00",
+      "costWithoutTax": 3827
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 014",
+      "nombre": "ELEMENTO M 014",
+      "precioRaw": "$4.410,00",
+      "costWithoutTax": 4410
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 016",
+      "nombre": "ELEMENTO M 016",
+      "precioRaw": "$1.664,00",
+      "costWithoutTax": 1664
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 024",
+      "nombre": "ELEMENTO M 024",
+      "precioRaw": "$3.910,00",
+      "costWithoutTax": 3910
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 026",
+      "nombre": "ELEMENTO M 026",
+      "precioRaw": "$1.498,00",
+      "costWithoutTax": 1498
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 101",
+      "nombre": "ELEMENTO M 101",
+      "precioRaw": "$1.498,00",
+      "costWithoutTax": 1498
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 101 BOX",
+      "nombre": "ELEMENTO M 101 BOX",
+      "precioRaw": "$9.069,00",
+      "costWithoutTax": 9069
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 1011",
+      "nombre": "ELEMENTO M 1011",
+      "precioRaw": "$998,00",
+      "costWithoutTax": 998
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 101D",
+      "nombre": "ELEMENTO M 101D",
+      "precioRaw": "$1.498,00",
+      "costWithoutTax": 1498
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 101L",
+      "nombre": "ELEMENTO M 101L",
+      "precioRaw": "$1.498,00",
+      "costWithoutTax": 1498
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 101L.3",
+      "nombre": "ELEMENTO M 101L.3",
+      "precioRaw": "$4.077,00",
+      "costWithoutTax": 4077
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 1020",
+      "nombre": "ELEMENTO M 1020",
+      "precioRaw": "$1.498,00",
+      "costWithoutTax": 1498
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 102D",
+      "nombre": "ELEMENTO M 102D",
+      "precioRaw": "$1.664,00",
+      "costWithoutTax": 1664
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 102L",
+      "nombre": "ELEMENTO M 102L",
+      "precioRaw": "$1.664,00",
+      "costWithoutTax": 1664
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 102L.3",
+      "nombre": "ELEMENTO M 102L.3",
+      "precioRaw": "$4.826,00",
+      "costWithoutTax": 4826
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 1090",
+      "nombre": "ELEMENTO M 1090",
+      "precioRaw": "$1.830,00",
+      "costWithoutTax": 1830
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 200",
+      "nombre": "ELEMENTO M 200",
+      "precioRaw": "$1.997,00",
+      "costWithoutTax": 1997
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 201L",
+      "nombre": "ELEMENTO M 201/L",
+      "precioRaw": "$1.997,00",
+      "costWithoutTax": 1997
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 202",
+      "nombre": "ELEMENTO M 202",
+      "precioRaw": "$1.997,00",
+      "costWithoutTax": 1997
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 401E",
+      "nombre": "ELEMENTO M 401E",
+      "precioRaw": "$1.914,00",
+      "costWithoutTax": 1914
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 401L",
+      "nombre": "ELEMENTO M 401L",
+      "precioRaw": "$1.914,00",
+      "costWithoutTax": 1914
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 402L",
+      "nombre": "ELEMENTO M 402L",
+      "precioRaw": "$2.163,00",
+      "costWithoutTax": 2163
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 402R",
+      "nombre": "ELEMENTO M 402R",
+      "precioRaw": "$2.163,00",
+      "costWithoutTax": 2163
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 404S",
+      "nombre": "ELEMENTO M 404S",
+      "precioRaw": "$1.414,00",
+      "costWithoutTax": 1414
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 405S",
+      "nombre": "ELEMENTO M 405S",
+      "precioRaw": "$1.747,00",
+      "costWithoutTax": 1747
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 513.3",
+      "nombre": "ELEMENTO M 513.3",
+      "precioRaw": "$4.826,00",
+      "costWithoutTax": 4826
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 544",
+      "nombre": "ELEMENTO M 544",
+      "precioRaw": "$1.664,00",
+      "costWithoutTax": 1664
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 545",
+      "nombre": "ELEMENTO M 545",
+      "precioRaw": "$2.080,00",
+      "costWithoutTax": 2080
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 550",
+      "nombre": "ELEMENTO M 550",
+      "precioRaw": "$1.997,00",
+      "costWithoutTax": 1997
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 560.2",
+      "nombre": "ELEMENTO M 560.2",
+      "precioRaw": "$3.162,00",
+      "costWithoutTax": 3162
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 651",
+      "nombre": "ELEMENTO M 651",
+      "precioRaw": "$1.830,00",
+      "costWithoutTax": 1830
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 652",
+      "nombre": "ELEMENTO M 652",
+      "precioRaw": "$2.080,00",
+      "costWithoutTax": 2080
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 720",
+      "nombre": "ELEMENTO M 720",
+      "precioRaw": "$3.744,00",
+      "costWithoutTax": 3744
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 721",
+      "nombre": "ELEMENTO M 721",
+      "precioRaw": "$2.579,00",
+      "costWithoutTax": 2579
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 730",
+      "nombre": "ELEMENTO M 730",
+      "precioRaw": "$4.160,00",
+      "costWithoutTax": 4160
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 731",
+      "nombre": "ELEMENTO M 731",
+      "precioRaw": "$2.912,00",
+      "costWithoutTax": 2912
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 792A",
+      "nombre": "ELEMENTO M 792A",
+      "precioRaw": "$6.323,00",
+      "costWithoutTax": 6323
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 792N",
+      "nombre": "ELEMENTO M 792N",
+      "precioRaw": "$6.323,00",
+      "costWithoutTax": 6323
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 912",
+      "nombre": "ELEMENTO M 912",
+      "precioRaw": "$2.330,00",
+      "costWithoutTax": 2330
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 951",
+      "nombre": "ELEMENTO M 951",
+      "precioRaw": "$2.330,00",
+      "costWithoutTax": 2330
+    },
+    {
+      "marca": "Elemento Medias",
+      "codigo": "ELEMENTO M 953D",
+      "nombre": "ELEMENTO M 953D",
+      "precioRaw": "$2.080,00",
+      "costWithoutTax": 2080
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 1408",
+      "nombre": "FLOYD 1408",
+      "precioRaw": "$2.746,00",
+      "costWithoutTax": 2746
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 1409",
+      "nombre": "FLOYD 1409",
+      "precioRaw": "$2.163,00",
+      "costWithoutTax": 2163
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 1420",
+      "nombre": "FLOYD 1420",
+      "precioRaw": "$2.080,00",
+      "costWithoutTax": 2080
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 1600",
+      "nombre": "FLOYD 1600",
+      "precioRaw": "$1.747,00",
+      "costWithoutTax": 1747
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 3000",
+      "nombre": "FLOYD 3000",
+      "precioRaw": "$3.494,00",
+      "costWithoutTax": 3494
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 3010",
+      "nombre": "FLOYD 3010",
+      "precioRaw": "$4.077,00",
+      "costWithoutTax": 4077
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 55 T1",
+      "nombre": "FLOYD 55 T1",
+      "precioRaw": "$1.414,00",
+      "costWithoutTax": 1414
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 55 T2",
+      "nombre": "FLOYD 55 T2",
+      "precioRaw": "$1.664,00",
+      "costWithoutTax": 1664
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 55 T3",
+      "nombre": "FLOYD 55 T3",
+      "precioRaw": "$2.080,00",
+      "costWithoutTax": 2080
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 55 T4",
+      "nombre": "FLOYD 55 T4",
+      "precioRaw": "$2.246,00",
+      "costWithoutTax": 2246
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 59 T1",
+      "nombre": "FLOYD 59 T1",
+      "precioRaw": "$1.248,00",
+      "costWithoutTax": 1248
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 59 T2",
+      "nombre": "FLOYD 59 T2",
+      "precioRaw": "$1.414,00",
+      "costWithoutTax": 1414
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 59 T3",
+      "nombre": "FLOYD 59 T3",
+      "precioRaw": "$1.581,00",
+      "costWithoutTax": 1581
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 59 T4",
+      "nombre": "FLOYD 59 T4",
+      "precioRaw": "$1.747,00",
+      "costWithoutTax": 1747
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 63 T0",
+      "nombre": "FLOYD 63 T0",
+      "precioRaw": "$1.165,00",
+      "costWithoutTax": 1165
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 63 T1",
+      "nombre": "FLOYD 63 T1",
+      "precioRaw": "$1.498,00",
+      "costWithoutTax": 1498
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 63 T2",
+      "nombre": "FLOYD 63 T2",
+      "precioRaw": "$1.581,00",
+      "costWithoutTax": 1581
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD 63 T3",
+      "nombre": "FLOYD 63 T3",
+      "precioRaw": "$1.747,00",
+      "costWithoutTax": 1747
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD CL09",
+      "nombre": "FLOYD CL09",
+      "precioRaw": "$1.581,00",
+      "costWithoutTax": 1581
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD GO 413",
+      "nombre": "FLOYD GO 413",
+      "precioRaw": "$1.581,00",
+      "costWithoutTax": 1581
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD GO 470",
+      "nombre": "FLOYD GO 470",
+      "precioRaw": "$2.163,00",
+      "costWithoutTax": 2163
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD GO 600",
+      "nombre": "FLOYD GO 600",
+      "precioRaw": "$3.827,00",
+      "costWithoutTax": 3827
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD GO 740",
+      "nombre": "FLOYD GO 740",
+      "precioRaw": "$1.664,00",
+      "costWithoutTax": 1664
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD GO 760",
+      "nombre": "FLOYD GO 760",
+      "precioRaw": "$2.246,00",
+      "costWithoutTax": 2246
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD MJ12",
+      "nombre": "FLOYD MJ12",
+      "precioRaw": "$2.496,00",
+      "costWithoutTax": 2496
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD MJ17",
+      "nombre": "FLOYD MJ17",
+      "precioRaw": "$2.080,00",
+      "costWithoutTax": 2080
+    },
+    {
+      "marca": "FLOYD",
+      "codigo": "FLOYD MJ19",
+      "nombre": "FLOYD MJ19",
+      "precioRaw": "$2.496,00",
+      "costWithoutTax": 2496
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5000",
+      "nombre": "FRASHE 5000",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5000E",
+      "nombre": "FRASHE 5000E",
+      "precioRaw": "$6.906,00",
+      "costWithoutTax": 6906
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5001",
+      "nombre": "FRASHE 5001",
+      "precioRaw": "$7.987,00",
+      "costWithoutTax": 7987
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5003",
+      "nombre": "FRASHE 5003",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5003E",
+      "nombre": "FRASHE 5003E",
+      "precioRaw": "$6.906,00",
+      "costWithoutTax": 6906
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5004",
+      "nombre": "FRASHE 5004",
+      "precioRaw": "$7.987,00",
+      "costWithoutTax": 7987
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5007",
+      "nombre": "FRASHE 5007",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5007E",
+      "nombre": "FRASHE 5007E",
+      "precioRaw": "$6.906,00",
+      "costWithoutTax": 6906
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5009",
+      "nombre": "FRASHE 5009",
+      "precioRaw": "$7.987,00",
+      "costWithoutTax": 7987
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5010",
+      "nombre": "FRASHE 5010",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5010E",
+      "nombre": "FRASHE 5010E",
+      "precioRaw": "$6.906,00",
+      "costWithoutTax": 6906
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5011",
+      "nombre": "FRASHE 5011",
+      "precioRaw": "$7.987,00",
+      "costWithoutTax": 7987
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5012",
+      "nombre": "FRASHE 5012",
+      "precioRaw": "$6.822,00",
+      "costWithoutTax": 6822
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5012E",
+      "nombre": "FRASHE 5012E",
+      "precioRaw": "$7.654,00",
+      "costWithoutTax": 7654
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5013",
+      "nombre": "FRASHE 5013",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5013E",
+      "nombre": "FRASHE 5013E",
+      "precioRaw": "$6.906,00",
+      "costWithoutTax": 6906
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5015",
+      "nombre": "FRASHE 5015",
+      "precioRaw": "$7.987,00",
+      "costWithoutTax": 7987
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5016",
+      "nombre": "FRASHE 5016",
+      "precioRaw": "$9.568,00",
+      "costWithoutTax": 9568
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5017",
+      "nombre": "FRASHE 5017",
+      "precioRaw": "$9.984,00",
+      "costWithoutTax": 9984
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5019",
+      "nombre": "FRASHE 5019",
+      "precioRaw": "$7.571,00",
+      "costWithoutTax": 7571
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 5020",
+      "nombre": "FRASHE 5020",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 507",
+      "nombre": "FRASHE 507",
+      "precioRaw": "$5.741,00",
+      "costWithoutTax": 5741
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 507E",
+      "nombre": "FRASHE 507E",
+      "precioRaw": "$6.739,00",
+      "costWithoutTax": 6739
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 508",
+      "nombre": "FRASHE 508",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 508E",
+      "nombre": "FRASHE 508E",
+      "precioRaw": "$7.738,00",
+      "costWithoutTax": 7738
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 509",
+      "nombre": "FRASHE 509",
+      "precioRaw": "$7.072,00",
+      "costWithoutTax": 7072
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 509E",
+      "nombre": "FRASHE 509E",
+      "precioRaw": "$7.904,00",
+      "costWithoutTax": 7904
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 510",
+      "nombre": "FRASHE 510",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 524",
+      "nombre": "FRASHE 524",
+      "precioRaw": "$9.318,00",
+      "costWithoutTax": 9318
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 527",
+      "nombre": "FRASHE 527",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 544",
+      "nombre": "FRASHE 544",
+      "precioRaw": "$7.571,00",
+      "costWithoutTax": 7571
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 555",
+      "nombre": "FRASHE 555",
+      "precioRaw": "$8.986,00",
+      "costWithoutTax": 8986
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 570",
+      "nombre": "FRASHE 570",
+      "precioRaw": "$7.488,00",
+      "costWithoutTax": 7488
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 599",
+      "nombre": "FRASHE 599",
+      "precioRaw": "$6.822,00",
+      "costWithoutTax": 6822
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 603",
+      "nombre": "FRASHE 603",
+      "precioRaw": "$9.901,00",
+      "costWithoutTax": 9901
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 624",
+      "nombre": "FRASHE 624",
+      "precioRaw": "$10.899,00",
+      "costWithoutTax": 10899
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 658",
+      "nombre": "FRASHE 658",
+      "precioRaw": "$6.240,00",
+      "costWithoutTax": 6240
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 660",
+      "nombre": "FRASHE 660",
+      "precioRaw": "$8.486,00",
+      "costWithoutTax": 8486
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 9000",
+      "nombre": "FRASHE 9000",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 9014",
+      "nombre": "FRASHE 9014",
+      "precioRaw": "$7.904,00",
+      "costWithoutTax": 7904
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 9015",
+      "nombre": "FRASHE 9015",
+      "precioRaw": "$7.072,00",
+      "costWithoutTax": 7072
+    },
+    {
+      "marca": "FRASHE",
+      "codigo": "FRASHE 9017",
+      "nombre": "FRASHE 9017",
+      "precioRaw": "$8.070,00",
+      "costWithoutTax": 8070
+    },
+    {
+      "marca": "GABELA",
+      "codigo": "GABELA 1250",
+      "nombre": "GABELA 1250",
+      "precioRaw": "$5.325,00",
+      "costWithoutTax": 5325
+    },
+    {
+      "marca": "GABELA",
+      "codigo": "GABELA 1500",
+      "nombre": "GABELA 1500",
+      "precioRaw": "$5.325,00",
+      "costWithoutTax": 5325
+    },
+    {
+      "marca": "GABELA",
+      "codigo": "GABELA 1800",
+      "nombre": "GABELA 1800",
+      "precioRaw": "$5.741,00",
+      "costWithoutTax": 5741
+    },
+    {
+      "marca": "GABELA",
+      "codigo": "GABELA 2100",
+      "nombre": "GABELA 2100",
+      "precioRaw": "$5.075,00",
+      "costWithoutTax": 5075
+    },
+    {
+      "marca": "GABELA",
+      "codigo": "GABELA 3300",
+      "nombre": "GABELA 3300",
+      "precioRaw": "$5.658,00",
+      "costWithoutTax": 5658
+    },
+    {
+      "marca": "GABELA",
+      "codigo": "GABELA 4300",
+      "nombre": "GABELA 4300",
+      "precioRaw": "$5.907,00",
+      "costWithoutTax": 5907
+    },
+    {
+      "marca": "GABELA",
+      "codigo": "GABELA 4400",
+      "nombre": "GABELA 4400",
+      "precioRaw": "$5.658,00",
+      "costWithoutTax": 5658
+    },
+    {
+      "marca": "GABELA",
+      "codigo": "GABELA 5100",
+      "nombre": "GABELA 5100",
+      "precioRaw": "$5.658,00",
+      "costWithoutTax": 5658
+    },
+    {
+      "marca": "GABELA",
+      "codigo": "GABELA 7100",
+      "nombre": "GABELA 7100",
+      "precioRaw": "$6.157,00",
+      "costWithoutTax": 6157
+    },
+    {
+      "marca": "GABELA",
+      "codigo": "GABELA 7200",
+      "nombre": "GABELA 7200",
+      "precioRaw": "$5.242,00",
+      "costWithoutTax": 5242
+    },
+    {
+      "marca": "Jaia Pantuflas",
+      "codigo": "J PANTUFLAS 155",
+      "nombre": "J PANTUFLAS 155",
+      "precioRaw": "$13.562,00",
+      "costWithoutTax": 13562
+    },
+    {
+      "marca": "Jaia Pantuflas",
+      "codigo": "J PANTUFLAS 243",
+      "nombre": "J PANTUFLAS 243",
+      "precioRaw": "$16.390,00",
+      "costWithoutTax": 16390
+    },
+    {
+      "marca": "Jaia Pantuflas",
+      "codigo": "J PANTUFLAS 4029",
+      "nombre": "J PANTUFLAS 4029 COLON",
+      "precioRaw": "$14.643,00",
+      "costWithoutTax": 14643
+    },
+    {
+      "marca": "Jaia Pantuflas",
+      "codigo": "J PANTUFLAS 4037",
+      "nombre": "JAIA PANTUFLAS 4037 SARA",
+      "precioRaw": "$16.973,00",
+      "costWithoutTax": 16973
+    },
+    {
+      "marca": "Jaia Pantuflas",
+      "codigo": "J PANTUFLAS 4039",
+      "nombre": "JAIA PANTUFLAS 4039 LISA",
+      "precioRaw": "$17.472,00",
+      "costWithoutTax": 17472
+    },
+    {
+      "marca": "Jaia Pantuflas",
+      "codigo": "J PANTUFLAS 4040",
+      "nombre": "JAIA PANTUFLAS 4040 PAZ",
+      "precioRaw": "$16.557,00",
+      "costWithoutTax": 16557
+    },
+    {
+      "marca": "Jaia Pantuflas",
+      "codigo": "J PANTUFLAS 43",
+      "nombre": "J PANTUFLAS 43",
+      "precioRaw": "$15.475,00",
+      "costWithoutTax": 15475
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 102CLASICO",
+      "nombre": "Kaury 102CLASICO Pack x 3 Cola Less Regulable",
+      "precioRaw": "$8.154,00",
+      "costWithoutTax": 8154
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 103",
+      "nombre": "Kaury 103 Pack x 2 Bóxer Femeninos",
+      "precioRaw": "$9.152,00",
+      "costWithoutTax": 9152
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 110",
+      "nombre": "Kaury 110 Pack x 3 Cola Less",
+      "precioRaw": "$6.989,00",
+      "costWithoutTax": 6989
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 111",
+      "nombre": "Kaury 111 Pack x 3 Vedetina",
+      "precioRaw": "$8.154,00",
+      "costWithoutTax": 8154
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 114",
+      "nombre": "Kaury 114 Pack x 3 Cola Less",
+      "precioRaw": "$7.238,00",
+      "costWithoutTax": 7238
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 116",
+      "nombre": "Kaury 116 Pack x 3 Cola Less",
+      "precioRaw": "$8.320,00",
+      "costWithoutTax": 8320
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 117",
+      "nombre": "Kaury 117 Pack x 3 Cola Less",
+      "precioRaw": "$8.736,00",
+      "costWithoutTax": 8736
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 122",
+      "nombre": "KAURY 122",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 127",
+      "nombre": "KAURY 127",
+      "precioRaw": "$7.238,00",
+      "costWithoutTax": 7238
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 134",
+      "nombre": "KAURY 134",
+      "precioRaw": "$8.154,00",
+      "costWithoutTax": 8154
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 143",
+      "nombre": "KAURY 143",
+      "precioRaw": "$9.568,00",
+      "costWithoutTax": 9568
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 155",
+      "nombre": "KAURY 155",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 156",
+      "nombre": "KAURY 156",
+      "precioRaw": "$8.062,00",
+      "costWithoutTax": 8062
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 159",
+      "nombre": "KAURY 159",
+      "precioRaw": "$7.405,00",
+      "costWithoutTax": 7405
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 160",
+      "nombre": "KAURY 160",
+      "precioRaw": "$7.654,00",
+      "costWithoutTax": 7654
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 161",
+      "nombre": "KAURY 161",
+      "precioRaw": "$8.653,00",
+      "costWithoutTax": 8653
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 162",
+      "nombre": "KAURY 162",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 163",
+      "nombre": "KAURY 163",
+      "precioRaw": "$9.318,00",
+      "costWithoutTax": 9318
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 167",
+      "nombre": "KAURY 167",
+      "precioRaw": "$8.736,00",
+      "costWithoutTax": 8736
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 171",
+      "nombre": "KAURY 171",
+      "precioRaw": "$7.738,00",
+      "costWithoutTax": 7738
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 172",
+      "nombre": "KAURY 172",
+      "precioRaw": "$7.987,00",
+      "costWithoutTax": 7987
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 175",
+      "nombre": "KAURY 175",
+      "precioRaw": "$7.322,00",
+      "costWithoutTax": 7322
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 18",
+      "nombre": "Kaury 18 Pack x 3 Cola Less",
+      "precioRaw": "$8.320,00",
+      "costWithoutTax": 8320
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 31",
+      "nombre": "KAURY 31 SURTIDO 1",
+      "precioRaw": "$7.488,00",
+      "costWithoutTax": 7488
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 34",
+      "nombre": "Kaury 34 Pack x 3 Cola Less",
+      "precioRaw": "$6.822,00",
+      "costWithoutTax": 6822
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 35",
+      "nombre": "Kaury 35 Pack x 3 Vedetina",
+      "precioRaw": "$7.987,00",
+      "costWithoutTax": 7987
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 4030",
+      "nombre": "KAURY 4030",
+      "precioRaw": "$13.645,00",
+      "costWithoutTax": 13645
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 4710",
+      "nombre": "Kaury 4710",
+      "precioRaw": "$13.395,00",
+      "costWithoutTax": 13395
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 4790",
+      "nombre": "Kaury 4790",
+      "precioRaw": "$14.061,00",
+      "costWithoutTax": 14061
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 4950",
+      "nombre": "Kaury 4950 Conjunto Algodón con Mariposa",
+      "precioRaw": "$13.146,00",
+      "costWithoutTax": 13146
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 7020",
+      "nombre": "KAURY 7020",
+      "precioRaw": "$10.733,00",
+      "costWithoutTax": 10733
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 74",
+      "nombre": "KAURY 74 VARIOS 1",
+      "precioRaw": "$8.736,00",
+      "costWithoutTax": 8736
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 8102",
+      "nombre": "Kaury 8102",
+      "precioRaw": "$13.229,00",
+      "costWithoutTax": 13229
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 8130",
+      "nombre": "Kaury 8130",
+      "precioRaw": "$11.315,00",
+      "costWithoutTax": 11315
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 8165",
+      "nombre": "Kaury 8165",
+      "precioRaw": "$12.563,00",
+      "costWithoutTax": 12563
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 8175",
+      "nombre": "Kaury 8175",
+      "precioRaw": "$16.058,00",
+      "costWithoutTax": 16058
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 8185",
+      "nombre": "Kaury 8185 Conjunto de Algodón",
+      "precioRaw": "$10.067,00",
+      "costWithoutTax": 10067
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 8191",
+      "nombre": "Kaury 8191 Conjunto Microfibra y Colaless Regulable",
+      "precioRaw": "$11.814,00",
+      "costWithoutTax": 11814
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 8192",
+      "nombre": "Kaury 8192",
+      "precioRaw": "$10.400,00",
+      "costWithoutTax": 10400
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 8204",
+      "nombre": "Kaury 8204",
+      "precioRaw": "$15.642,00",
+      "costWithoutTax": 15642
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8212",
+      "nombre": "KAURY 8212",
+      "precioRaw": "$13.478,00",
+      "costWithoutTax": 13478
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8214",
+      "nombre": "KAURY 8214",
+      "precioRaw": "$15.558,00",
+      "costWithoutTax": 15558
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8215",
+      "nombre": "KAURY 8215",
+      "precioRaw": "$10.234,00",
+      "costWithoutTax": 10234
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8219",
+      "nombre": "KAURY 8219",
+      "precioRaw": "$15.558,00",
+      "costWithoutTax": 15558
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8225",
+      "nombre": "KAURY 8225",
+      "precioRaw": "$14.144,00",
+      "costWithoutTax": 14144
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8226",
+      "nombre": "KAURY 8226",
+      "precioRaw": "$11.232,00",
+      "costWithoutTax": 11232
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8231",
+      "nombre": "KAURY 8231",
+      "precioRaw": "$14.643,00",
+      "costWithoutTax": 14643
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8236",
+      "nombre": "KAURY 8236",
+      "precioRaw": "$10.566,00",
+      "costWithoutTax": 10566
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8237",
+      "nombre": "KAURY 8237",
+      "precioRaw": "$11.565,00",
+      "costWithoutTax": 11565
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8238",
+      "nombre": "KAURY 8238",
+      "precioRaw": "$9.984,00",
+      "costWithoutTax": 9984
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8239",
+      "nombre": "KAURY 8239",
+      "precioRaw": "$11.066,00",
+      "costWithoutTax": 11066
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8240",
+      "nombre": "KAURY 8240",
+      "precioRaw": "$17.139,00",
+      "costWithoutTax": 17139
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8244",
+      "nombre": "KAURY 8244",
+      "precioRaw": "$12.397,00",
+      "costWithoutTax": 12397
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8248",
+      "nombre": "KAURY 8248",
+      "precioRaw": "$16.307,00",
+      "costWithoutTax": 16307
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8249",
+      "nombre": "KAURY 8249",
+      "precioRaw": "$11.398,00",
+      "costWithoutTax": 11398
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "KAURY 8252",
+      "nombre": "KAURY 8252",
+      "precioRaw": "$11.731,00",
+      "costWithoutTax": 11731
+    },
+    {
+      "marca": "Kaury",
+      "codigo": "Kaury 83",
+      "nombre": "KAURY 83 VARIOS 1",
+      "precioRaw": "$6.822,00",
+      "costWithoutTax": 6822
+    },
+    {
+      "marca": "Kolper",
+      "codigo": "Kolper 2000",
+      "nombre": "Kolper 2000",
+      "precioRaw": "$2.746,00",
+      "costWithoutTax": 2746
+    },
+    {
+      "marca": "Kolper",
+      "codigo": "Kolper 2001",
+      "nombre": "Kolper 2001",
+      "precioRaw": "$2.995,00",
+      "costWithoutTax": 2995
+    },
+    {
+      "marca": "Kolper",
+      "codigo": "Kolper 2002",
+      "nombre": "Kolper 2002",
+      "precioRaw": "$3.578,00",
+      "costWithoutTax": 3578
+    },
+    {
+      "marca": "Kolper",
+      "codigo": "KOLPER 2400",
+      "nombre": "KOLPER 2400",
+      "precioRaw": "$4.150,00",
+      "costWithoutTax": 4150
+    },
+    {
+      "marca": "Kolper",
+      "codigo": "KOLPER 3000",
+      "nombre": "KOLPER 3000",
+      "precioRaw": "$4.770,00",
+      "costWithoutTax": 4770
+    },
+    {
+      "marca": "Kolper",
+      "codigo": "KOLPER 3100",
+      "nombre": "KOLPER 3100",
+      "precioRaw": "$5.110,00",
+      "costWithoutTax": 5110
+    },
+    {
+      "marca": "Kolper",
+      "codigo": "Kolper 3355",
+      "nombre": "Kolper 3355",
+      "precioRaw": "$3.328,00",
+      "costWithoutTax": 3328
+    },
+    {
+      "marca": "Kolper",
+      "codigo": "Kolper 3355E",
+      "nombre": "Kolper 3355E",
+      "precioRaw": "$3.661,00",
+      "costWithoutTax": 3661
+    },
+    {
+      "marca": "Kolper",
+      "codigo": "Kolper 3357",
+      "nombre": "Kolper 3357",
+      "precioRaw": "$3.411,00",
+      "costWithoutTax": 3411
+    },
+    {
+      "marca": "Kolper",
+      "codigo": "Kolper 3357E",
+      "nombre": "Kolper 3357E",
+      "precioRaw": "$3.744,00",
+      "costWithoutTax": 3744
+    },
+    {
+      "marca": "Kolper",
+      "codigo": "KOLPER 3900",
+      "nombre": "KOLPER 3900",
+      "precioRaw": "$3.350,00",
+      "costWithoutTax": 3350
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4115",
+      "nombre": "LARA TEENS 4115",
+      "precioRaw": "$10.234,00",
+      "costWithoutTax": 10234
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4120",
+      "nombre": "LARA TEENS 4120",
+      "precioRaw": "$9.651,00",
+      "costWithoutTax": 9651
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4163",
+      "nombre": "LARA TEENS 4163",
+      "precioRaw": "$8.403,00",
+      "costWithoutTax": 8403
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4178",
+      "nombre": "LARA TEENS 4178",
+      "precioRaw": "$8.570,00",
+      "costWithoutTax": 8570
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4193",
+      "nombre": "LARA TEENS 4193",
+      "precioRaw": "$9.235,00",
+      "costWithoutTax": 9235
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4280",
+      "nombre": "LARA TEENS 4280",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4285",
+      "nombre": "LARA TEENS 4285",
+      "precioRaw": "$9.818,00",
+      "costWithoutTax": 9818
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4356",
+      "nombre": "LARA TEENS 4356",
+      "precioRaw": "$10.400,00",
+      "costWithoutTax": 10400
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4385",
+      "nombre": "LARA TEENS 4385",
+      "precioRaw": "$11.232,00",
+      "costWithoutTax": 11232
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4650",
+      "nombre": "LARA TEENS 4650",
+      "precioRaw": "$9.402,00",
+      "costWithoutTax": 9402
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4680",
+      "nombre": "LARA TEENS 4680",
+      "precioRaw": "$9.818,00",
+      "costWithoutTax": 9818
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4720",
+      "nombre": "LARA TEENS 4720",
+      "precioRaw": "$11.315,00",
+      "costWithoutTax": 11315
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 4725",
+      "nombre": "LARA TEENS 4725",
+      "precioRaw": "$10.650,00",
+      "costWithoutTax": 10650
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 5510",
+      "nombre": "LARA TEENS 5510",
+      "precioRaw": "$5.491,00",
+      "costWithoutTax": 5491
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 5700",
+      "nombre": "LARA TEENS 5700",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 5750",
+      "nombre": "LARA TEENS 5750",
+      "precioRaw": "$9.651,00",
+      "costWithoutTax": 9651
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 6150",
+      "nombre": "LARA TEENS 6150",
+      "precioRaw": "$4.077,00",
+      "costWithoutTax": 4077
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 6785",
+      "nombre": "LARA TEENS 6785",
+      "precioRaw": "$6.406,00",
+      "costWithoutTax": 6406
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 7450",
+      "nombre": "LARA TEENS 7450",
+      "precioRaw": "$9.568,00",
+      "costWithoutTax": 9568
+    },
+    {
+      "marca": "LARA",
+      "codigo": "LARA TEENS 8150",
+      "nombre": "LARA TEENS 8150",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26225",
+      "nombre": "LENCATEX 26225",
+      "precioRaw": "$15.642,00",
+      "costWithoutTax": 15642
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26305",
+      "nombre": "LENCATEX 26305",
+      "precioRaw": "$20.218,00",
+      "costWithoutTax": 20218
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26306",
+      "nombre": "LENCATEX 26306",
+      "precioRaw": "$20.883,00",
+      "costWithoutTax": 20883
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26308",
+      "nombre": "LENCATEX 26308",
+      "precioRaw": "$21.299,00",
+      "costWithoutTax": 21299
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26312",
+      "nombre": "LENCATEX 26312",
+      "precioRaw": "$21.299,00",
+      "costWithoutTax": 21299
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26314",
+      "nombre": "LENCATEX 26314",
+      "precioRaw": "$21.299,00",
+      "costWithoutTax": 21299
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26321",
+      "nombre": "LENCATEX 26321",
+      "precioRaw": "$20.218,00",
+      "costWithoutTax": 20218
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26324",
+      "nombre": "LENCATEX 26324",
+      "precioRaw": "$21.965,00",
+      "costWithoutTax": 21965
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26326",
+      "nombre": "LENCATEX 26326",
+      "precioRaw": "$20.218,00",
+      "costWithoutTax": 20218
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26330",
+      "nombre": "LENCATEX 26330",
+      "precioRaw": "$26.458,00",
+      "costWithoutTax": 26458
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26331",
+      "nombre": "LENCATEX 26331",
+      "precioRaw": "$28.205,00",
+      "costWithoutTax": 28205
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26521",
+      "nombre": "LENCATEX 26521",
+      "precioRaw": "$19.718,00",
+      "costWithoutTax": 19718
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26522",
+      "nombre": "LENCATEX 26522",
+      "precioRaw": "$20.550,00",
+      "costWithoutTax": 20550
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26920",
+      "nombre": "LENCATEX 26920",
+      "precioRaw": "$17.472,00",
+      "costWithoutTax": 17472
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26924",
+      "nombre": "LENCATEX 26924",
+      "precioRaw": "$18.637,00",
+      "costWithoutTax": 18637
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26931",
+      "nombre": "LENCATEX 26931",
+      "precioRaw": "$16.806,00",
+      "costWithoutTax": 16806
+    },
+    {
+      "marca": "LENCATEX",
+      "codigo": "LENCATEX 26932",
+      "nombre": "LENCATEX 26932",
+      "precioRaw": "$17.139,00",
+      "costWithoutTax": 17139
+    },
+    {
+      "marca": "LODY MEN",
+      "codigo": "LODY MEN 742",
+      "nombre": "LODY MEN 742",
+      "precioRaw": "$6.573,00",
+      "costWithoutTax": 6573
+    },
+    {
+      "marca": "LODY MEN",
+      "codigo": "LODY MEN 742E",
+      "nombre": "LODY MEN 742E",
+      "precioRaw": "$6.906,00",
+      "costWithoutTax": 6906
+    },
+    {
+      "marca": "LODY MEN",
+      "codigo": "LODY MEN 944",
+      "nombre": "LODY MEN 944",
+      "precioRaw": "$6.573,00",
+      "costWithoutTax": 6573
+    },
+    {
+      "marca": "LODY MEN",
+      "codigo": "LODY MEN 944E",
+      "nombre": "LODY MEN 944E",
+      "precioRaw": "$6.906,00",
+      "costWithoutTax": 6906
+    },
+    {
+      "marca": "LODY MEN",
+      "codigo": "LODY MEN 971",
+      "nombre": "LODY MEN 971",
+      "precioRaw": "$7.322,00",
+      "costWithoutTax": 7322
+    },
+    {
+      "marca": "LODY MEN",
+      "codigo": "LODY MEN 980",
+      "nombre": "LODY MEN 980",
+      "precioRaw": "$7.322,00",
+      "costWithoutTax": 7322
+    },
+    {
+      "marca": "LODY MEN",
+      "codigo": "LODY MEN 982",
+      "nombre": "LODY MEN 982",
+      "precioRaw": "$7.322,00",
+      "costWithoutTax": 7322
+    },
+    {
+      "marca": "LODY MEN",
+      "codigo": "LODY MEN 986",
+      "nombre": "LODY MEN 986",
+      "precioRaw": "$7.322,00",
+      "costWithoutTax": 7322
+    },
+    {
+      "marca": "LODY MEN",
+      "codigo": "LODY MEN 987",
+      "nombre": "LODY MEN 987",
+      "precioRaw": "$7.322,00",
+      "costWithoutTax": 7322
+    },
+    {
+      "marca": "LODY MEN",
+      "codigo": "LODY MEN 988",
+      "nombre": "LODY MEN 988",
+      "precioRaw": "$7.322,00",
+      "costWithoutTax": 7322
+    },
+    {
+      "marca": "LODY MEN",
+      "codigo": "LODY MEN 989",
+      "nombre": "LODY MEN 989",
+      "precioRaw": "$8.819,00",
+      "costWithoutTax": 8819
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 10",
+      "nombre": "MAIA 10",
+      "precioRaw": "$3.910,00",
+      "costWithoutTax": 3910
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 1000",
+      "nombre": "MAIA 1000",
+      "precioRaw": "$7.738,00",
+      "costWithoutTax": 7738
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 1200",
+      "nombre": "MAIA 1200",
+      "precioRaw": "$6.573,00",
+      "costWithoutTax": 6573
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 1250",
+      "nombre": "MAIA 1250",
+      "precioRaw": "$6.906,00",
+      "costWithoutTax": 6906
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 1300",
+      "nombre": "MAIA 1300",
+      "precioRaw": "$7.904,00",
+      "costWithoutTax": 7904
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 140",
+      "nombre": "MAIA 140",
+      "precioRaw": "$2.746,00",
+      "costWithoutTax": 2746
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 1400",
+      "nombre": "MAIA 1400",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 150",
+      "nombre": "MAIA 150",
+      "precioRaw": "$2.579,00",
+      "costWithoutTax": 2579
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 185",
+      "nombre": "MAIA 185",
+      "precioRaw": "$3.494,00",
+      "costWithoutTax": 3494
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 2100",
+      "nombre": "MAIA 2100",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 250",
+      "nombre": "MAIA 250",
+      "precioRaw": "$2.829,00",
+      "costWithoutTax": 2829
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 3100",
+      "nombre": "MAIA 3100",
+      "precioRaw": "$8.986,00",
+      "costWithoutTax": 8986
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 350",
+      "nombre": "MAIA 350",
+      "precioRaw": "$2.829,00",
+      "costWithoutTax": 2829
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 3790",
+      "nombre": "MAIA 3790",
+      "precioRaw": "$8.570,00",
+      "costWithoutTax": 8570
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 6000",
+      "nombre": "MAIA 6000",
+      "precioRaw": "$6.240,00",
+      "costWithoutTax": 6240
+    },
+    {
+      "marca": "MAIA",
+      "codigo": "MAIA 6010",
+      "nombre": "MAIA 6010",
+      "precioRaw": "$9.984,00",
+      "costWithoutTax": 9984
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 10137",
+      "nombre": "MARCELA KOURY 10137",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 10138",
+      "nombre": "MARCELA KOURY 10138",
+      "precioRaw": "$7.238,00",
+      "costWithoutTax": 7238
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 10247",
+      "nombre": "MARCELA KOURY 10247",
+      "precioRaw": "$4.826,00",
+      "costWithoutTax": 4826
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 10252",
+      "nombre": "MK 10252",
+      "precioRaw": "$5.491,00",
+      "costWithoutTax": 5491
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 1042",
+      "nombre": "MARCELA KOURY 1042",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 1053",
+      "nombre": "MARCELA KOURY 1053",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 11137",
+      "nombre": "MARCELA KOURY 11137",
+      "precioRaw": "$8.403,00",
+      "costWithoutTax": 8403
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 11138",
+      "nombre": "MARCELA KOURY 11138",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 11252",
+      "nombre": "MK 11252",
+      "precioRaw": "$6.323,00",
+      "costWithoutTax": 6323
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 1142",
+      "nombre": "MARCELA KOURY 1142",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 1153",
+      "nombre": "MARCELA KOURY 1153",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 12137",
+      "nombre": "MARCELA KOURY 12137",
+      "precioRaw": "$7.987,00",
+      "costWithoutTax": 7987
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 12138",
+      "nombre": "MARCELA KOURY 12138",
+      "precioRaw": "$7.571,00",
+      "costWithoutTax": 7571
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 12247",
+      "nombre": "MARCELA KOURY 12247",
+      "precioRaw": "$5.325,00",
+      "costWithoutTax": 5325
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 12252",
+      "nombre": "MK 12252",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 1242",
+      "nombre": "MARCELA KOURY 1242",
+      "precioRaw": "$6.989,00",
+      "costWithoutTax": 6989
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 1253",
+      "nombre": "MARCELA KOURY 1253",
+      "precioRaw": "$6.989,00",
+      "costWithoutTax": 6989
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 1453",
+      "nombre": "MARCELA KOURY 1453",
+      "precioRaw": "$7.238,00",
+      "costWithoutTax": 7238
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5084",
+      "nombre": "MARCELA KOURY 5084",
+      "precioRaw": "$11.648,00",
+      "costWithoutTax": 11648
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5223",
+      "nombre": "MARCELA KOURY 5223",
+      "precioRaw": "$10.733,00",
+      "costWithoutTax": 10733
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5275",
+      "nombre": "MARCELA KOURY 5275",
+      "precioRaw": "$10.483,00",
+      "costWithoutTax": 10483
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5322",
+      "nombre": "MARCELA KOURY 5322",
+      "precioRaw": "$12.813,00",
+      "costWithoutTax": 12813
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5323",
+      "nombre": "MARCELA KOURY 5323",
+      "precioRaw": "$13.395,00",
+      "costWithoutTax": 13395
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5328",
+      "nombre": "MARCELA KOURY 5328",
+      "precioRaw": "$10.317,00",
+      "costWithoutTax": 10317
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5484",
+      "nombre": "MARCELA KOURY 5484",
+      "precioRaw": "$9.901,00",
+      "costWithoutTax": 9901
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5556",
+      "nombre": "MARCELA KOURY 5556",
+      "precioRaw": "$12.979,00",
+      "costWithoutTax": 12979
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5599",
+      "nombre": "MARCELA KOURY 5599",
+      "precioRaw": "$17.638,00",
+      "costWithoutTax": 17638
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5727",
+      "nombre": "MARCELA KOURY 5727",
+      "precioRaw": "$12.813,00",
+      "costWithoutTax": 12813
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5790",
+      "nombre": "MK 5790",
+      "precioRaw": "$14.560,00",
+      "costWithoutTax": 14560
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5793",
+      "nombre": "MK 5793",
+      "precioRaw": "$14.643,00",
+      "costWithoutTax": 14643
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5794",
+      "nombre": "MK 5794",
+      "precioRaw": "$15.392,00",
+      "costWithoutTax": 15392
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5795",
+      "nombre": "MK 5795",
+      "precioRaw": "$17.722,00",
+      "costWithoutTax": 17722
+    },
+    {
+      "marca": "Marcela Koury",
+      "codigo": "MK 5796",
+      "nombre": "MK 5796",
+      "precioRaw": "$11.814,00",
+      "costWithoutTax": 11814
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 1000",
+      "nombre": "MAREY 1000",
+      "precioRaw": "$3.494,00",
+      "costWithoutTax": 3494
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 102",
+      "nombre": "MAREY 102",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 103",
+      "nombre": "MAREY 103",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 106",
+      "nombre": "MAREY 106",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 107",
+      "nombre": "MAREY 107",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 121",
+      "nombre": "MAREY 121",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 20000",
+      "nombre": "MAREY 20000",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 20008",
+      "nombre": "MAREY 20008",
+      "precioRaw": "$7.488,00",
+      "costWithoutTax": 7488
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 21000",
+      "nombre": "MAREY 21000",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 3000",
+      "nombre": "MAREY 3000",
+      "precioRaw": "$6.739,00",
+      "costWithoutTax": 6739
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 30001",
+      "nombre": "MAREY 30001",
+      "precioRaw": "$7.488,00",
+      "costWithoutTax": 7488
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 30002",
+      "nombre": "MAREY 30002",
+      "precioRaw": "$7.488,00",
+      "costWithoutTax": 7488
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 30003",
+      "nombre": "MAREY 30003",
+      "precioRaw": "$7.488,00",
+      "costWithoutTax": 7488
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 45",
+      "nombre": "MAREY 45",
+      "precioRaw": "$6.739,00",
+      "costWithoutTax": 6739
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 5000",
+      "nombre": "MAREY 5000",
+      "precioRaw": "$3.661,00",
+      "costWithoutTax": 3661
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 5025",
+      "nombre": "MAREY 5025",
+      "precioRaw": "$3.994,00",
+      "costWithoutTax": 3994
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 700",
+      "nombre": "MAREY 700",
+      "precioRaw": "$5.907,00",
+      "costWithoutTax": 5907
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 757",
+      "nombre": "MAREY 757",
+      "precioRaw": "$6.157,00",
+      "costWithoutTax": 6157
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 759",
+      "nombre": "MAREY 759",
+      "precioRaw": "$6.157,00",
+      "costWithoutTax": 6157
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 82",
+      "nombre": "MAREY 82",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 904",
+      "nombre": "MAREY 904",
+      "precioRaw": "$3.910,00",
+      "costWithoutTax": 3910
+    },
+    {
+      "marca": "MAREY",
+      "codigo": "MAREY 905",
+      "nombre": "MAREY 905",
+      "precioRaw": "$6.656,00",
+      "costWithoutTax": 6656
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 100",
+      "nombre": "MAXIMA 100",
+      "precioRaw": "$5.158,00",
+      "costWithoutTax": 5158
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 10000",
+      "nombre": "MAXIMA 10000",
+      "precioRaw": "$1.498,00",
+      "costWithoutTax": 1498
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 101",
+      "nombre": "MAXIMA 101",
+      "precioRaw": "$6.573,00",
+      "costWithoutTax": 6573
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 10100",
+      "nombre": "MAXIMA 10100",
+      "precioRaw": "$1.498,00",
+      "costWithoutTax": 1498
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 1012",
+      "nombre": "MAXIMA 1012",
+      "precioRaw": "$5.907,00",
+      "costWithoutTax": 5907
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 1013",
+      "nombre": "MAXIMA 1013",
+      "precioRaw": "$5.075,00",
+      "costWithoutTax": 5075
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 102",
+      "nombre": "MAXIMA 102",
+      "precioRaw": "$4.659,00",
+      "costWithoutTax": 4659
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 10200",
+      "nombre": "MAXIMA 10200",
+      "precioRaw": "$1.248,00",
+      "costWithoutTax": 1248
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 103",
+      "nombre": "MAXIMA 103",
+      "precioRaw": "$5.574,00",
+      "costWithoutTax": 5574
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 10300",
+      "nombre": "MAXIMA 10300",
+      "precioRaw": "$1.248,00",
+      "costWithoutTax": 1248
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 110",
+      "nombre": "MAXIMA 110",
+      "precioRaw": "$6.906,00",
+      "costWithoutTax": 6906
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 111",
+      "nombre": "MAXIMA 111",
+      "precioRaw": "$8.070,00",
+      "costWithoutTax": 8070
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 112",
+      "nombre": "MAXIMA 112",
+      "precioRaw": "$5.907,00",
+      "costWithoutTax": 5907
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 120",
+      "nombre": "MAXIMA 120",
+      "precioRaw": "$7.322,00",
+      "costWithoutTax": 7322
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 121",
+      "nombre": "MAXIMA 121",
+      "precioRaw": "$8.403,00",
+      "costWithoutTax": 8403
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 122",
+      "nombre": "MAXIMA 122",
+      "precioRaw": "$5.990,00",
+      "costWithoutTax": 5990
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 130",
+      "nombre": "MAXIMA 130",
+      "precioRaw": "$8.986,00",
+      "costWithoutTax": 8986
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 150",
+      "nombre": "MAXIMA 150",
+      "precioRaw": "$5.741,00",
+      "costWithoutTax": 5741
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 151",
+      "nombre": "MAXIMA 151",
+      "precioRaw": "$7.488,00",
+      "costWithoutTax": 7488
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 152",
+      "nombre": "MAXIMA 152",
+      "precioRaw": "$7.904,00",
+      "costWithoutTax": 7904
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 154",
+      "nombre": "MAXIMA 154",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 3050",
+      "nombre": "MAXIMA 3050",
+      "precioRaw": "$8.986,00",
+      "costWithoutTax": 8986
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 3051",
+      "nombre": "MAXIMA 3051",
+      "precioRaw": "$8.736,00",
+      "costWithoutTax": 8736
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 3052",
+      "nombre": "MAXIMA 3052",
+      "precioRaw": "$8.736,00",
+      "costWithoutTax": 8736
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 309",
+      "nombre": "MAXIMA 309",
+      "precioRaw": "$5.574,00",
+      "costWithoutTax": 5574
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 345",
+      "nombre": "MAXIMA 345",
+      "precioRaw": "$5.242,00",
+      "costWithoutTax": 5242
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 4011",
+      "nombre": "MAXIMA 4011",
+      "precioRaw": "$2.912,00",
+      "costWithoutTax": 2912
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 4014",
+      "nombre": "MAXIMA 4014",
+      "precioRaw": "$3.661,00",
+      "costWithoutTax": 3661
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 407",
+      "nombre": "MAXIMA 407",
+      "precioRaw": "$1.914,00",
+      "costWithoutTax": 1914
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 408",
+      "nombre": "MAXIMA 408",
+      "precioRaw": "$3.827,00",
+      "costWithoutTax": 3827
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 420",
+      "nombre": "MAXIMA 420",
+      "precioRaw": "$3.994,00",
+      "costWithoutTax": 3994
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 425",
+      "nombre": "MAXIMA 425",
+      "precioRaw": "$4.493,00",
+      "costWithoutTax": 4493
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 426",
+      "nombre": "MAXIMA 426",
+      "precioRaw": "$5.158,00",
+      "costWithoutTax": 5158
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 427",
+      "nombre": "MAXIMA 427",
+      "precioRaw": "$3.994,00",
+      "costWithoutTax": 3994
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 5010",
+      "nombre": "MAXIMA 5010",
+      "precioRaw": "$749,00",
+      "costWithoutTax": 749
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 5014",
+      "nombre": "MAXIMA 5014",
+      "precioRaw": "$915,00",
+      "costWithoutTax": 915
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 5019",
+      "nombre": "MAXIMA 5019",
+      "precioRaw": "$1.248,00",
+      "costWithoutTax": 1248
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 514",
+      "nombre": "MAXIMA 514",
+      "precioRaw": "$7.488,00",
+      "costWithoutTax": 7488
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 6000",
+      "nombre": "MAXIMA 6000",
+      "precioRaw": "$832,00",
+      "costWithoutTax": 832
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 605",
+      "nombre": "MAXIMA 605",
+      "precioRaw": "$1.498,00",
+      "costWithoutTax": 1498
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 608.1",
+      "nombre": "MAXIMA 608.1",
+      "precioRaw": "$4.243,00",
+      "costWithoutTax": 4243
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 608.3",
+      "nombre": "MAXIMA 608.3",
+      "precioRaw": "$4.243,00",
+      "costWithoutTax": 4243
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 6100",
+      "nombre": "MAXIMA 6100",
+      "precioRaw": "$832,00",
+      "costWithoutTax": 832
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 6200",
+      "nombre": "MAXIMA 6200",
+      "precioRaw": "$915,00",
+      "costWithoutTax": 915
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 6300",
+      "nombre": "MAXIMA 6300",
+      "precioRaw": "$1.082,00",
+      "costWithoutTax": 1082
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 6600",
+      "nombre": "MAXIMA 6600",
+      "precioRaw": "$915,00",
+      "costWithoutTax": 915
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 678",
+      "nombre": "MAXIMA 678",
+      "precioRaw": "$1.414,00",
+      "costWithoutTax": 1414
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 679",
+      "nombre": "MAXIMA 679",
+      "precioRaw": "$2.496,00",
+      "costWithoutTax": 2496
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 681",
+      "nombre": "MAXIMA 681",
+      "precioRaw": "$1.331,00",
+      "costWithoutTax": 1331
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 684",
+      "nombre": "MAXIMA 684",
+      "precioRaw": "$4.077,00",
+      "costWithoutTax": 4077
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 685",
+      "nombre": "MAXIMA 685",
+      "precioRaw": "$3.162,00",
+      "costWithoutTax": 3162
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 7100",
+      "nombre": "MAXIMA 7100",
+      "precioRaw": "$832,00",
+      "costWithoutTax": 832
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 7-2",
+      "nombre": "MAXIMA 7-2",
+      "precioRaw": "$3.328,00",
+      "costWithoutTax": 3328
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 7200",
+      "nombre": "MAXIMA 7200",
+      "precioRaw": "$915,00",
+      "costWithoutTax": 915
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 7300",
+      "nombre": "MAXIMA 7300",
+      "precioRaw": "$1.082,00",
+      "costWithoutTax": 1082
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 7-4",
+      "nombre": "MAXIMA 7-4",
+      "precioRaw": "$2.579,00",
+      "costWithoutTax": 2579
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 7600",
+      "nombre": "MAXIMA 7600",
+      "precioRaw": "$915,00",
+      "costWithoutTax": 915
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 8000",
+      "nombre": "MAXIMA 8000",
+      "precioRaw": "$1.165,00",
+      "costWithoutTax": 1165
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 8100",
+      "nombre": "MAXIMA 8100",
+      "precioRaw": "$1.165,00",
+      "costWithoutTax": 1165
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 8200",
+      "nombre": "MAXIMA 8200",
+      "precioRaw": "$1.082,00",
+      "costWithoutTax": 1082
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 8300",
+      "nombre": "MAXIMA 8300",
+      "precioRaw": "$1.082,00",
+      "costWithoutTax": 1082
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 8400",
+      "nombre": "MAXIMA 8400",
+      "precioRaw": "$998,00",
+      "costWithoutTax": 998
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 9000",
+      "nombre": "MAXIMA 9000",
+      "precioRaw": "$1.664,00",
+      "costWithoutTax": 1664
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 9100",
+      "nombre": "MAXIMA 9100",
+      "precioRaw": "$1.664,00",
+      "costWithoutTax": 1664
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 9200",
+      "nombre": "MAXIMA 9200",
+      "precioRaw": "$1.248,00",
+      "costWithoutTax": 1248
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 9300",
+      "nombre": "MAXIMA 9300",
+      "precioRaw": "$1.248,00",
+      "costWithoutTax": 1248
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 9500",
+      "nombre": "MAXIMA 9500",
+      "precioRaw": "$1.498,00",
+      "costWithoutTax": 1498
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA 9600",
+      "nombre": "MAXIMA 9600",
+      "precioRaw": "$1.498,00",
+      "costWithoutTax": 1498
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA PANTU100",
+      "nombre": "MAXIMA PANTU100",
+      "precioRaw": "$3.994,00",
+      "costWithoutTax": 3994
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA PANTU105",
+      "nombre": "MAXIMA PANTU105",
+      "precioRaw": "$4.326,00",
+      "costWithoutTax": 4326
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA PANTU107",
+      "nombre": "MAXIMA PANTU107",
+      "precioRaw": "$4.326,00",
+      "costWithoutTax": 4326
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA PANTU83",
+      "nombre": "MAXIMA PANTU83",
+      "precioRaw": "$3.411,00",
+      "costWithoutTax": 3411
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA PANTU84",
+      "nombre": "MAXIMA PANTU84",
+      "precioRaw": "$3.411,00",
+      "costWithoutTax": 3411
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA PANTU87",
+      "nombre": "MAXIMA PANTU87",
+      "precioRaw": "$3.411,00",
+      "costWithoutTax": 3411
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA PANTU89",
+      "nombre": "MAXIMA PANTU89",
+      "precioRaw": "$3.411,00",
+      "costWithoutTax": 3411
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA PANTU90",
+      "nombre": "MAXIMA PANTU90",
+      "precioRaw": "$3.411,00",
+      "costWithoutTax": 3411
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA PANTU92",
+      "nombre": "MAXIMA PANTU92",
+      "precioRaw": "$3.411,00",
+      "costWithoutTax": 3411
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA PANTU93",
+      "nombre": "MAXIMA PANTU93",
+      "precioRaw": "$3.994,00",
+      "costWithoutTax": 3994
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA PANTU95",
+      "nombre": "MAXIMA PANTU95",
+      "precioRaw": "$3.994,00",
+      "costWithoutTax": 3994
+    },
+    {
+      "marca": "MAXIMA",
+      "codigo": "MAXIMA PANTU96",
+      "nombre": "MAXIMA PANTU96",
+      "precioRaw": "$3.994,00",
+      "costWithoutTax": 3994
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 3115",
+      "nombre": "MELIFERA 3115",
+      "precioRaw": "$12.064,00",
+      "costWithoutTax": 12064
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 3125",
+      "nombre": "MELIFERA 3125",
+      "precioRaw": "$9.984,00",
+      "costWithoutTax": 9984
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 3250",
+      "nombre": "MELIFERA 3250",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 3750",
+      "nombre": "MELIFERA 3750",
+      "precioRaw": "$9.318,00",
+      "costWithoutTax": 9318
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 3760",
+      "nombre": "MELIFERA 3760",
+      "precioRaw": "$12.397,00",
+      "costWithoutTax": 12397
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 3780",
+      "nombre": "MELIFERA 3780",
+      "precioRaw": "$8.902,00",
+      "costWithoutTax": 8902
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 3800",
+      "nombre": "MELIFERA 3800",
+      "precioRaw": "$6.989,00",
+      "costWithoutTax": 6989
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 3810",
+      "nombre": "MELIFERA 3810",
+      "precioRaw": "$8.736,00",
+      "costWithoutTax": 8736
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 3840",
+      "nombre": "MELIFERA 3840",
+      "precioRaw": "$12.064,00",
+      "costWithoutTax": 12064
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 3880",
+      "nombre": "MELIFERA 3880",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 3890",
+      "nombre": "MELIFERA 3890",
+      "precioRaw": "$9.651,00",
+      "costWithoutTax": 9651
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 3895",
+      "nombre": "MELIFERA 3895",
+      "precioRaw": "$12.147,00",
+      "costWithoutTax": 12147
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 4020",
+      "nombre": "MELIFERA 4020",
+      "precioRaw": "$7.571,00",
+      "costWithoutTax": 7571
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 6000",
+      "nombre": "MELIFERA 6000",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 6010",
+      "nombre": "MELIFERA 6010",
+      "precioRaw": "$7.405,00",
+      "costWithoutTax": 7405
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 6020",
+      "nombre": "MELIFERA 6020",
+      "precioRaw": "$8.570,00",
+      "costWithoutTax": 8570
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 8100",
+      "nombre": "MELIFERA 8100",
+      "precioRaw": "$9.069,00",
+      "costWithoutTax": 9069
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 8200",
+      "nombre": "MELIFERA 8200",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 905",
+      "nombre": "MELIFERA 905",
+      "precioRaw": "$8.486,00",
+      "costWithoutTax": 8486
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 915",
+      "nombre": "MELIFERA 915",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA 990",
+      "nombre": "MELIFERA 990",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA B500",
+      "nombre": "MELIFERA B500",
+      "precioRaw": "$11.232,00",
+      "costWithoutTax": 11232
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA S100",
+      "nombre": "MELIFERA S100",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA S103",
+      "nombre": "MELIFERA S103",
+      "precioRaw": "$8.403,00",
+      "costWithoutTax": 8403
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA S105",
+      "nombre": "MELIFERA S105",
+      "precioRaw": "$5.824,00",
+      "costWithoutTax": 5824
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA S106",
+      "nombre": "MELIFERA S106",
+      "precioRaw": "$6.822,00",
+      "costWithoutTax": 6822
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA S108",
+      "nombre": "MELIFERA S108",
+      "precioRaw": "$7.571,00",
+      "costWithoutTax": 7571
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA S600",
+      "nombre": "MELIFERA S600",
+      "precioRaw": "$9.318,00",
+      "costWithoutTax": 9318
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA S610",
+      "nombre": "MELIFERA S610",
+      "precioRaw": "$12.813,00",
+      "costWithoutTax": 12813
+    },
+    {
+      "marca": "MELIFERA",
+      "codigo": "MELIFERA S620",
+      "nombre": "MELIFERA S620",
+      "precioRaw": "$13.146,00",
+      "costWithoutTax": 13146
+    },
+    {
+      "marca": "MOZIONE",
+      "codigo": "MOZIONE 4287",
+      "nombre": "MOZIONE 4287",
+      "precioRaw": "$7.238,00",
+      "costWithoutTax": 7238
+    },
+    {
+      "marca": "MOZIONE",
+      "codigo": "MOZIONE 6474",
+      "nombre": "MOZIONE 6474",
+      "precioRaw": "$18.221,00",
+      "costWithoutTax": 18221
+    },
+    {
+      "marca": "MOZIONE",
+      "codigo": "MOZIONE 6520",
+      "nombre": "MOZIONE 6520",
+      "precioRaw": "$14.893,00",
+      "costWithoutTax": 14893
+    },
+    {
+      "marca": "MOZIONE",
+      "codigo": "MOZIONE 6521",
+      "nombre": "MOZIONE 6521",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "MOZIONE",
+      "codigo": "MOZIONE 7090",
+      "nombre": "MOZIONE 7090",
+      "precioRaw": "$8.486,00",
+      "costWithoutTax": 8486
+    },
+    {
+      "marca": "MOZIONE",
+      "codigo": "MOZIONE 7091",
+      "nombre": "MOZIONE 7091",
+      "precioRaw": "$10.733,00",
+      "costWithoutTax": 10733
+    },
+    {
+      "marca": "MOZIONE",
+      "codigo": "MOZIONE 8017",
+      "nombre": "MOZIONE 8017",
+      "precioRaw": "$15.142,00",
+      "costWithoutTax": 15142
+    },
+    {
+      "marca": "MOZIONE",
+      "codigo": "MOZIONE 8021",
+      "nombre": "MOZIONE 8021",
+      "precioRaw": "$16.307,00",
+      "costWithoutTax": 16307
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10003",
+      "nombre": "SAYKA 10003",
+      "precioRaw": "$8.902,00",
+      "costWithoutTax": 8902
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10006",
+      "nombre": "SAYKA 10006",
+      "precioRaw": "$7.654,00",
+      "costWithoutTax": 7654
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10030",
+      "nombre": "SAYKA 10030",
+      "precioRaw": "$8.403,00",
+      "costWithoutTax": 8403
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10150",
+      "nombre": "SAYKA 10150",
+      "precioRaw": "$6.323,00",
+      "costWithoutTax": 6323
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10151",
+      "nombre": "SAYKA 10151",
+      "precioRaw": "$6.406,00",
+      "costWithoutTax": 6406
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10152",
+      "nombre": "SAYKA 10152",
+      "precioRaw": "$6.406,00",
+      "costWithoutTax": 6406
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10153",
+      "nombre": "SAYKA 10153",
+      "precioRaw": "$6.406,00",
+      "costWithoutTax": 6406
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10155",
+      "nombre": "SAYKA 10155",
+      "precioRaw": "$7.405,00",
+      "costWithoutTax": 7405
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10156",
+      "nombre": "SAYKA 10156",
+      "precioRaw": "$7.238,00",
+      "costWithoutTax": 7238
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10157",
+      "nombre": "SAYKA 10157",
+      "precioRaw": "$7.322,00",
+      "costWithoutTax": 7322
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10159",
+      "nombre": "SAYKA 10159",
+      "precioRaw": "$7.405,00",
+      "costWithoutTax": 7405
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10215",
+      "nombre": "SAYKA 10215",
+      "precioRaw": "$7.738,00",
+      "costWithoutTax": 7738
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10404",
+      "nombre": "SAYKA 10404",
+      "precioRaw": "$8.653,00",
+      "costWithoutTax": 8653
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10500",
+      "nombre": "SAYKA 10500",
+      "precioRaw": "$7.072,00",
+      "costWithoutTax": 7072
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10520",
+      "nombre": "SAYKA 10520",
+      "precioRaw": "$8.902,00",
+      "costWithoutTax": 8902
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 10704",
+      "nombre": "SAYKA 10704",
+      "precioRaw": "$7.405,00",
+      "costWithoutTax": 7405
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 1110",
+      "nombre": "SAYKA 1110",
+      "precioRaw": "$3.827,00",
+      "costWithoutTax": 3827
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 1120",
+      "nombre": "SAYKA 1120",
+      "precioRaw": "$3.328,00",
+      "costWithoutTax": 3328
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 15",
+      "nombre": "SAYKA 15",
+      "precioRaw": "$3.994,00",
+      "costWithoutTax": 3994
+    },
+    {
+      "marca": "SAYKA",
+      "codigo": "SAYKA 17",
+      "nombre": "SAYKA 17",
+      "precioRaw": "$3.245,00",
+      "costWithoutTax": 3245
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 1062",
+      "nombre": "SEXY LALI 1062",
+      "precioRaw": "$9.984,00",
+      "costWithoutTax": 9984
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 1073",
+      "nombre": "SEXY LALI 1073",
+      "precioRaw": "$12.230,00",
+      "costWithoutTax": 12230
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 1076",
+      "nombre": "SEXY LALI 1076",
+      "precioRaw": "$12.397,00",
+      "costWithoutTax": 12397
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 1081",
+      "nombre": "SEXY LALI 1081",
+      "precioRaw": "$10.150,00",
+      "costWithoutTax": 10150
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 1089",
+      "nombre": "SEXY LALI 1089",
+      "precioRaw": "$11.981,00",
+      "costWithoutTax": 11981
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 2001",
+      "nombre": "SEXY LALI 2001",
+      "precioRaw": "$11.731,00",
+      "costWithoutTax": 11731
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 2004",
+      "nombre": "SEXY LALI 2004",
+      "precioRaw": "$12.230,00",
+      "costWithoutTax": 12230
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 2053",
+      "nombre": "SEXY LALI 2053",
+      "precioRaw": "$10.650,00",
+      "costWithoutTax": 10650
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 2055",
+      "nombre": "SEXY LALI 2055",
+      "precioRaw": "$13.229,00",
+      "costWithoutTax": 13229
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 2090",
+      "nombre": "SEXY LALI 2090",
+      "precioRaw": "$10.650,00",
+      "costWithoutTax": 10650
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 2092",
+      "nombre": "SEXY LALI 2092",
+      "precioRaw": "$10.317,00",
+      "costWithoutTax": 10317
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 860",
+      "nombre": "SEXY LALI 860",
+      "precioRaw": "$8.403,00",
+      "costWithoutTax": 8403
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 884",
+      "nombre": "SEXY LALI 884",
+      "precioRaw": "$7.904,00",
+      "costWithoutTax": 7904
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 890",
+      "nombre": "SEXY LALI 890",
+      "precioRaw": "$6.323,00",
+      "costWithoutTax": 6323
+    },
+    {
+      "marca": "Sexy Lali",
+      "codigo": "SEXY LALI 916",
+      "nombre": "SEXY LALI 916",
+      "precioRaw": "$10.317,00",
+      "costWithoutTax": 10317
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 2125",
+      "nombre": "SHEDYL 2125",
+      "precioRaw": "$7.904,00",
+      "costWithoutTax": 7904
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 29",
+      "nombre": "SHEDYL 29",
+      "precioRaw": "$22.048,00",
+      "costWithoutTax": 22048
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 3263",
+      "nombre": "SHEDYL 3263",
+      "precioRaw": "$20.883,00",
+      "costWithoutTax": 20883
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 3264",
+      "nombre": "SHEDYL 3264",
+      "precioRaw": "$21.133,00",
+      "costWithoutTax": 21133
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 3266",
+      "nombre": "SHEDYL 3266",
+      "precioRaw": "$23.462,00",
+      "costWithoutTax": 23462
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 4288",
+      "nombre": "SHEDYL 4288",
+      "precioRaw": "$8.653,00",
+      "costWithoutTax": 8653
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 5245",
+      "nombre": "SHEDYL 5245",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 5247",
+      "nombre": "SHEDYL 5247",
+      "precioRaw": "$11.232,00",
+      "costWithoutTax": 11232
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 6219",
+      "nombre": "SHEDYL 6219",
+      "precioRaw": "$14.310,00",
+      "costWithoutTax": 14310
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 6229",
+      "nombre": "SHEDYL 6229",
+      "precioRaw": "$11.315,00",
+      "costWithoutTax": 11315
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 6409",
+      "nombre": "SHEDYL 6409",
+      "precioRaw": "$18.387,00",
+      "costWithoutTax": 18387
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 6514",
+      "nombre": "SHEDYL 6514",
+      "precioRaw": "$16.640,00",
+      "costWithoutTax": 16640
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 6516",
+      "nombre": "SHEDYL 6516",
+      "precioRaw": "$20.384,00",
+      "costWithoutTax": 20384
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 7085",
+      "nombre": "SHEDYL 7085",
+      "precioRaw": "$8.154,00",
+      "costWithoutTax": 8154
+    },
+    {
+      "marca": "SHEDYL",
+      "codigo": "SHEDYL 8006",
+      "nombre": "SHEDYL 8006",
+      "precioRaw": "$19.718,00",
+      "costWithoutTax": 19718
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1287",
+      "nombre": "SIGRY 1287",
+      "precioRaw": "$12.896,00",
+      "costWithoutTax": 12896
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1295",
+      "nombre": "SIGRY 1295",
+      "precioRaw": "$18.221,00",
+      "costWithoutTax": 18221
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1305",
+      "nombre": "SIGRY 1305",
+      "precioRaw": "$16.640,00",
+      "costWithoutTax": 16640
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1395",
+      "nombre": "SIGRY 1395",
+      "precioRaw": "$17.555,00",
+      "costWithoutTax": 17555
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1420",
+      "nombre": "SIGRY 1420",
+      "precioRaw": "$14.310,00",
+      "costWithoutTax": 14310
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1428",
+      "nombre": "SIGRY 1428",
+      "precioRaw": "$11.232,00",
+      "costWithoutTax": 11232
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1429",
+      "nombre": "SIGRY 1429",
+      "precioRaw": "$12.646,00",
+      "costWithoutTax": 12646
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1565",
+      "nombre": "SIGRY 1565",
+      "precioRaw": "$12.314,00",
+      "costWithoutTax": 12314
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1730",
+      "nombre": "SIGRY 1730",
+      "precioRaw": "$12.230,00",
+      "costWithoutTax": 12230
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1738",
+      "nombre": "SIGRY 1738",
+      "precioRaw": "$11.066,00",
+      "costWithoutTax": 11066
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1833",
+      "nombre": "SIGRY 1833",
+      "precioRaw": "$10.234,00",
+      "costWithoutTax": 10234
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1841",
+      "nombre": "SIGRY 1841",
+      "precioRaw": "$10.234,00",
+      "costWithoutTax": 10234
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1843",
+      "nombre": "SIGRY 1843",
+      "precioRaw": "$12.646,00",
+      "costWithoutTax": 12646
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1850",
+      "nombre": "SIGRY 1850",
+      "precioRaw": "$12.230,00",
+      "costWithoutTax": 12230
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1905",
+      "nombre": "SIGRY 1905",
+      "precioRaw": "$13.312,00",
+      "costWithoutTax": 13312
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1914",
+      "nombre": "SIGRY 1914",
+      "precioRaw": "$13.062,00",
+      "costWithoutTax": 13062
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1921",
+      "nombre": "SIGRY 1921",
+      "precioRaw": "$12.646,00",
+      "costWithoutTax": 12646
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1924",
+      "nombre": "SIGRY 1924",
+      "precioRaw": "$14.893,00",
+      "costWithoutTax": 14893
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1925",
+      "nombre": "SIGRY 1925",
+      "precioRaw": "$15.725,00",
+      "costWithoutTax": 15725
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1981",
+      "nombre": "SIGRY 1981",
+      "precioRaw": "$14.560,00",
+      "costWithoutTax": 14560
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 1992",
+      "nombre": "SIGRY 1992",
+      "precioRaw": "$11.648,00",
+      "costWithoutTax": 11648
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 5820",
+      "nombre": "SIGRY 5820",
+      "precioRaw": "$12.064,00",
+      "costWithoutTax": 12064
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 5836",
+      "nombre": "SIGRY 5836",
+      "precioRaw": "$13.562,00",
+      "costWithoutTax": 13562
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 5950",
+      "nombre": "SIGRY 5950",
+      "precioRaw": "$11.315,00",
+      "costWithoutTax": 11315
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 5955",
+      "nombre": "SIGRY 5955",
+      "precioRaw": "$10.650,00",
+      "costWithoutTax": 10650
+    },
+    {
+      "marca": "SIGRY",
+      "codigo": "SIGRY 7905",
+      "nombre": "SIGRY 7905",
+      "precioRaw": "$8.403,00",
+      "costWithoutTax": 8403
+    },
+    {
+      "marca": "SOPINK",
+      "codigo": "SOPINK 11793",
+      "nombre": "SOPINK 11793",
+      "precioRaw": "$31.117,00",
+      "costWithoutTax": 31117
+    },
+    {
+      "marca": "SOPINK",
+      "codigo": "SOPINK 11795",
+      "nombre": "SOPINK 11795",
+      "precioRaw": "$29.037,00",
+      "costWithoutTax": 29037
+    },
+    {
+      "marca": "SOPINK",
+      "codigo": "SOPINK 11796",
+      "nombre": "SOPINK 11796",
+      "precioRaw": "$29.037,00",
+      "costWithoutTax": 29037
+    },
+    {
+      "marca": "SOPINK",
+      "codigo": "SOPINK 11797",
+      "nombre": "SOPINK 11797",
+      "precioRaw": "$29.037,00",
+      "costWithoutTax": 29037
+    },
+    {
+      "marca": "SOPINK",
+      "codigo": "SOPINK 11803",
+      "nombre": "SOPINK 11803",
+      "precioRaw": "$45.677,00",
+      "costWithoutTax": 45677
+    },
+    {
+      "marca": "SOPINK",
+      "codigo": "SOPINK 11804",
+      "nombre": "SOPINK 11804",
+      "precioRaw": "$41.517,00",
+      "costWithoutTax": 41517
+    },
+    {
+      "marca": "SOPINK",
+      "codigo": "SOPINK 11807",
+      "nombre": "SOPINK 11807",
+      "precioRaw": "$43.597,00",
+      "costWithoutTax": 43597
+    },
+    {
+      "marca": "SOPINK",
+      "codigo": "SOPINK 11810",
+      "nombre": "SOPINK 11810",
+      "precioRaw": "$25.875,00",
+      "costWithoutTax": 25875
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 12002",
+      "nombre": "SOPINK C 12002",
+      "precioRaw": "$12.563,00",
+      "costWithoutTax": 12563
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 12006",
+      "nombre": "SOPINK C 12006",
+      "precioRaw": "$11.898,00",
+      "costWithoutTax": 11898
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 12014",
+      "nombre": "SOPINK C 12014",
+      "precioRaw": "$12.314,00",
+      "costWithoutTax": 12314
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 12019",
+      "nombre": "SOPINK C 12019",
+      "precioRaw": "$13.229,00",
+      "costWithoutTax": 13229
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 12022",
+      "nombre": "SOPINK C 12022",
+      "precioRaw": "$18.554,00",
+      "costWithoutTax": 18554
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 12042",
+      "nombre": "SOPINK C 12042",
+      "precioRaw": "$15.974,00",
+      "costWithoutTax": 15974
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 12064",
+      "nombre": "SOPINK C 12064",
+      "precioRaw": "$11.648,00",
+      "costWithoutTax": 11648
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 12084",
+      "nombre": "SOPINK C 12084",
+      "precioRaw": "$14.061,00",
+      "costWithoutTax": 14061
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 13001",
+      "nombre": "SOPINK C 13001",
+      "precioRaw": "$3.494,00",
+      "costWithoutTax": 3494
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 13003",
+      "nombre": "SOPINK C 13003",
+      "precioRaw": "$3.494,00",
+      "costWithoutTax": 3494
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 13004",
+      "nombre": "SOPINK C 13004",
+      "precioRaw": "$6.989,00",
+      "costWithoutTax": 6989
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 13005",
+      "nombre": "SOPINK C 13005",
+      "precioRaw": "$6.989,00",
+      "costWithoutTax": 6989
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 13008",
+      "nombre": "SOPINK C 13008",
+      "precioRaw": "$3.827,00",
+      "costWithoutTax": 3827
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 13013",
+      "nombre": "SOPINK C 13013",
+      "precioRaw": "$5.325,00",
+      "costWithoutTax": 5325
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 13021",
+      "nombre": "SOPINK C 13021",
+      "precioRaw": "$5.325,00",
+      "costWithoutTax": 5325
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 13052",
+      "nombre": "SOPINK C 13052",
+      "precioRaw": "$4.493,00",
+      "costWithoutTax": 4493
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 13201",
+      "nombre": "SOPINK C 13201",
+      "precioRaw": "$9.235,00",
+      "costWithoutTax": 9235
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 13211",
+      "nombre": "SOPINK C 13211",
+      "precioRaw": "$9.235,00",
+      "costWithoutTax": 9235
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 13304",
+      "nombre": "SOPINK C 13304",
+      "precioRaw": "$5.824,00",
+      "costWithoutTax": 5824
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 14007",
+      "nombre": "SOPINK C 14007",
+      "precioRaw": "$8.819,00",
+      "costWithoutTax": 8819
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 14008",
+      "nombre": "SOPINK C 14008",
+      "precioRaw": "$9.235,00",
+      "costWithoutTax": 9235
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 14009",
+      "nombre": "SOPINK C 14009",
+      "precioRaw": "$9.734,00",
+      "costWithoutTax": 9734
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 48212",
+      "nombre": "SOPINK C 48212",
+      "precioRaw": "$17.888,00",
+      "costWithoutTax": 17888
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 48214",
+      "nombre": "SOPINK C 48214",
+      "precioRaw": "$12.730,00",
+      "costWithoutTax": 12730
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 48301",
+      "nombre": "SOPINK C 48301",
+      "precioRaw": "$5.491,00",
+      "costWithoutTax": 5491
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 48302",
+      "nombre": "SOPINK C 48302",
+      "precioRaw": "$5.658,00",
+      "costWithoutTax": 5658
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 48311",
+      "nombre": "SOPINK C 48311",
+      "precioRaw": "$5.491,00",
+      "costWithoutTax": 5491
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 59204",
+      "nombre": "SOPINK C 59204",
+      "precioRaw": "$11.898,00",
+      "costWithoutTax": 11898
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 59308",
+      "nombre": "SOPINK C 59308",
+      "precioRaw": "$4.243,00",
+      "costWithoutTax": 4243
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 63200",
+      "nombre": "SOPINK C 63200",
+      "precioRaw": "$15.475,00",
+      "costWithoutTax": 15475
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 63204",
+      "nombre": "SOPINK C 63204",
+      "precioRaw": "$13.645,00",
+      "costWithoutTax": 13645
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 63301",
+      "nombre": "SOPINK C 63301",
+      "precioRaw": "$4.576,00",
+      "costWithoutTax": 4576
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 63302",
+      "nombre": "SOPINK C 63302",
+      "precioRaw": "$5.242,00",
+      "costWithoutTax": 5242
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 65200",
+      "nombre": "SOPINK C 65200",
+      "precioRaw": "$18.803,00",
+      "costWithoutTax": 18803
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 65210",
+      "nombre": "SOPINK C 65210",
+      "precioRaw": "$19.802,00",
+      "costWithoutTax": 19802
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 66500",
+      "nombre": "SOPINK C 66500",
+      "precioRaw": "$15.392,00",
+      "costWithoutTax": 15392
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 67210",
+      "nombre": "SOPINK C 67210",
+      "precioRaw": "$14.394,00",
+      "costWithoutTax": 14394
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 67301",
+      "nombre": "SOPINK C 67301",
+      "precioRaw": "$5.574,00",
+      "costWithoutTax": 5574
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 68500",
+      "nombre": "SOPINK C 68500",
+      "precioRaw": "$17.805,00",
+      "costWithoutTax": 17805
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 70500",
+      "nombre": "SOPINK C 70500",
+      "precioRaw": "$19.469,00",
+      "costWithoutTax": 19469
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 80204",
+      "nombre": "SOPINK C 80204",
+      "precioRaw": "$10.234,00",
+      "costWithoutTax": 10234
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 80209",
+      "nombre": "SOPINK C 80209",
+      "precioRaw": "$13.478,00",
+      "costWithoutTax": 13478
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 80214",
+      "nombre": "SOPINK C 80214",
+      "precioRaw": "$9.235,00",
+      "costWithoutTax": 9235
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 80301",
+      "nombre": "SOPINK C 80301",
+      "precioRaw": "$5.158,00",
+      "costWithoutTax": 5158
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 80308",
+      "nombre": "SOPINK C 80308",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 80311",
+      "nombre": "SOPINK C 80311",
+      "precioRaw": "$4.742,00",
+      "costWithoutTax": 4742
+    },
+    {
+      "marca": "SOPINK CORSETERIA",
+      "codigo": "SOPINK C 80401",
+      "nombre": "SOPINK C 80401",
+      "precioRaw": "$18.554,00",
+      "costWithoutTax": 18554
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 10000",
+      "nombre": "TAKKI 10000",
+      "precioRaw": "$3.994,00",
+      "costWithoutTax": 3994
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 1015",
+      "nombre": "TAKKI 1015",
+      "precioRaw": "$7.072,00",
+      "costWithoutTax": 7072
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 1030",
+      "nombre": "TAKKI 1030",
+      "precioRaw": "$5.075,00",
+      "costWithoutTax": 5075
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 1060",
+      "nombre": "TAKKI 1060",
+      "precioRaw": "$7.904,00",
+      "costWithoutTax": 7904
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 1080",
+      "nombre": "TAKKI 1080",
+      "precioRaw": "$8.320,00",
+      "costWithoutTax": 8320
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 1091",
+      "nombre": "TAKKI 1091",
+      "precioRaw": "$8.070,00",
+      "costWithoutTax": 8070
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 2060",
+      "nombre": "TAKKI 2060",
+      "precioRaw": "$6.490,00",
+      "costWithoutTax": 6490
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 2092",
+      "nombre": "TAKKI 2092",
+      "precioRaw": "$8.902,00",
+      "costWithoutTax": 8902
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 4012",
+      "nombre": "TAKKI 4012",
+      "precioRaw": "$7.405,00",
+      "costWithoutTax": 7405
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 4014",
+      "nombre": "TAKKI 4014",
+      "precioRaw": "$8.070,00",
+      "costWithoutTax": 8070
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 4042",
+      "nombre": "TAKKI 4042",
+      "precioRaw": "$9.069,00",
+      "costWithoutTax": 9069
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 4071",
+      "nombre": "TAKKI 4071",
+      "precioRaw": "$5.075,00",
+      "costWithoutTax": 5075
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 4075",
+      "nombre": "TAKKI 4075",
+      "precioRaw": "$8.819,00",
+      "costWithoutTax": 8819
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 40751",
+      "nombre": "TAKKI 4075/1",
+      "precioRaw": "$9.152,00",
+      "costWithoutTax": 9152
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 4076",
+      "nombre": "TAKKI 4076",
+      "precioRaw": "$8.819,00",
+      "costWithoutTax": 8819
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 4077",
+      "nombre": "TAKKI 4077",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 40771",
+      "nombre": "TAKKI 4077/1",
+      "precioRaw": "$8.154,00",
+      "costWithoutTax": 8154
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 4078",
+      "nombre": "TAKKI 4078",
+      "precioRaw": "$8.736,00",
+      "costWithoutTax": 8736
+    },
+    {
+      "marca": "TAKKI",
+      "codigo": "TAKKI 4079",
+      "nombre": "TAKKI 4079",
+      "precioRaw": "$9.152,00",
+      "costWithoutTax": 9152
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1001",
+      "nombre": "TIENTO 1001",
+      "precioRaw": "$10.150,00",
+      "costWithoutTax": 10150
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1001E",
+      "nombre": "TIENTO 1001E",
+      "precioRaw": "$11.814,00",
+      "costWithoutTax": 11814
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1006",
+      "nombre": "TIENTO 1006",
+      "precioRaw": "$10.650,00",
+      "costWithoutTax": 10650
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1006E",
+      "nombre": "TIENTO 1006E",
+      "precioRaw": "$11.814,00",
+      "costWithoutTax": 11814
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1012",
+      "nombre": "TIENTO 1012",
+      "precioRaw": "$11.066,00",
+      "costWithoutTax": 11066
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1013",
+      "nombre": "TIENTO 1013",
+      "precioRaw": "$11.565,00",
+      "costWithoutTax": 11565
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1018",
+      "nombre": "TIENTO 1018",
+      "precioRaw": "$10.150,00",
+      "costWithoutTax": 10150
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1100",
+      "nombre": "TIENTO 1100",
+      "precioRaw": "$13.146,00",
+      "costWithoutTax": 13146
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1100E",
+      "nombre": "TIENTO 1100E",
+      "precioRaw": "$14.310,00",
+      "costWithoutTax": 14310
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1110",
+      "nombre": "TIENTO 1110",
+      "precioRaw": "$13.312,00",
+      "costWithoutTax": 13312
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1110E",
+      "nombre": "TIENTO 1110E",
+      "precioRaw": "$14.726,00",
+      "costWithoutTax": 14726
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1120",
+      "nombre": "TIENTO 1120",
+      "precioRaw": "$12.480,00",
+      "costWithoutTax": 12480
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 1120E",
+      "nombre": "TIENTO 1120E",
+      "precioRaw": "$13.395,00",
+      "costWithoutTax": 13395
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 133",
+      "nombre": "TIENTO 133",
+      "precioRaw": "$12.230,00",
+      "costWithoutTax": 12230
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 2650",
+      "nombre": "TIENTO 2650",
+      "precioRaw": "$5.242,00",
+      "costWithoutTax": 5242
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 2650E",
+      "nombre": "TIENTO 2650E",
+      "precioRaw": "$6.074,00",
+      "costWithoutTax": 6074
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 2760",
+      "nombre": "TIENTO 2760",
+      "precioRaw": "$5.242,00",
+      "costWithoutTax": 5242
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 2803",
+      "nombre": "TIENTO 2803",
+      "precioRaw": "$8.819,00",
+      "costWithoutTax": 8819
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 2804",
+      "nombre": "TIENTO 2804",
+      "precioRaw": "$8.570,00",
+      "costWithoutTax": 8570
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 2915",
+      "nombre": "TIENTO 2915",
+      "precioRaw": "$9.069,00",
+      "costWithoutTax": 9069
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 486",
+      "nombre": "TIENTO 486",
+      "precioRaw": "$13.894,00",
+      "costWithoutTax": 13894
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 760",
+      "nombre": "TIENTO 760",
+      "precioRaw": "$12.979,00",
+      "costWithoutTax": 12979
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 796",
+      "nombre": "TIENTO 796",
+      "precioRaw": "$12.230,00",
+      "costWithoutTax": 12230
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 813",
+      "nombre": "TIENTO 813",
+      "precioRaw": "$9.318,00",
+      "costWithoutTax": 9318
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 816",
+      "nombre": "TIENTO 816",
+      "precioRaw": "$9.485,00",
+      "costWithoutTax": 9485
+    },
+    {
+      "marca": "TIENTO",
+      "codigo": "TIENTO 819",
+      "nombre": "TIENTO 819",
+      "precioRaw": "$9.318,00",
+      "costWithoutTax": 9318
+    },
+    {
+      "marca": "TRENDA",
+      "codigo": "TRENDA 209",
+      "nombre": "TRENDA 209",
+      "precioRaw": "$9.901,00",
+      "costWithoutTax": 9901
+    },
+    {
+      "marca": "TRENDA",
+      "codigo": "TRENDA 233",
+      "nombre": "TRENDA 233",
+      "precioRaw": "$10.733,00",
+      "costWithoutTax": 10733
+    },
+    {
+      "marca": "TRENDA",
+      "codigo": "TRENDA 234",
+      "nombre": "TRENDA 234",
+      "precioRaw": "$9.318,00",
+      "costWithoutTax": 9318
+    },
+    {
+      "marca": "TRENDA",
+      "codigo": "TRENDA 5050",
+      "nombre": "TRENDA 5050",
+      "precioRaw": "$12.979,00",
+      "costWithoutTax": 12979
+    },
+    {
+      "marca": "TRENDA",
+      "codigo": "TRENDA 5072",
+      "nombre": "TRENDA 5072",
+      "precioRaw": "$12.230,00",
+      "costWithoutTax": 12230
+    },
+    {
+      "marca": "TRENDA",
+      "codigo": "TRENDA 5073",
+      "nombre": "TRENDA 5073",
+      "precioRaw": "$13.229,00",
+      "costWithoutTax": 13229
+    },
+    {
+      "marca": "TRENDA",
+      "codigo": "TRENDA 5075",
+      "nombre": "TRENDA 5075",
+      "precioRaw": "$11.898,00",
+      "costWithoutTax": 11898
+    },
+    {
+      "marca": "TRENDA",
+      "codigo": "TRENDA 5077",
+      "nombre": "TRENDA 5077",
+      "precioRaw": "$11.731,00",
+      "costWithoutTax": 11731
+    },
+    {
+      "marca": "TRUA",
+      "codigo": "TRUA 1",
+      "nombre": "TRUA 1",
+      "precioRaw": "$4.992,00",
+      "costWithoutTax": 4992
+    },
+    {
+      "marca": "TRUA",
+      "codigo": "TRUA 11",
+      "nombre": "TRUA 11",
+      "precioRaw": "$5.158,00",
+      "costWithoutTax": 5158
+    },
+    {
+      "marca": "TRUA",
+      "codigo": "TRUA 31",
+      "nombre": "TRUA 31",
+      "precioRaw": "$5.574,00",
+      "costWithoutTax": 5574
+    },
+    {
+      "marca": "TRUA",
+      "codigo": "TRUA 32",
+      "nombre": "TRUA 32",
+      "precioRaw": "$6.406,00",
+      "costWithoutTax": 6406
+    },
+    {
+      "marca": "TRUA",
+      "codigo": "TRUA 33",
+      "nombre": "TRUA 33",
+      "precioRaw": "$6.573,00",
+      "costWithoutTax": 6573
+    },
+    {
+      "marca": "TRUA",
+      "codigo": "TRUA 34",
+      "nombre": "TRUA 34",
+      "precioRaw": "$6.822,00",
+      "costWithoutTax": 6822
+    },
+    {
+      "marca": "TRUA",
+      "codigo": "TRUA 38",
+      "nombre": "TRUA 38",
+      "precioRaw": "$6.323,00",
+      "costWithoutTax": 6323
+    },
+    {
+      "marca": "TRUA",
+      "codigo": "TRUA 5",
+      "nombre": "TRUA 5",
+      "precioRaw": "$5.574,00",
+      "costWithoutTax": 5574
+    },
+    {
+      "marca": "TRUA",
+      "codigo": "TRUA 9",
+      "nombre": "TRUA 9",
+      "precioRaw": "$6.406,00",
+      "costWithoutTax": 6406
+    },
+    {
+      "marca": "UAILEE",
+      "codigo": "UAILEE 1006",
+      "nombre": "UAILEE 1006",
+      "precioRaw": "$6.718,00",
+      "costWithoutTax": 6718
+    },
+    {
+      "marca": "UAILEE",
+      "codigo": "UAILEE 1011",
+      "nombre": "UAILEE 1011",
+      "precioRaw": "$9.090,00",
+      "costWithoutTax": 9090
+    },
+    {
+      "marca": "UAILEE",
+      "codigo": "UAILEE 2009",
+      "nombre": "UAILEE 2009",
+      "precioRaw": "$12.489,00",
+      "costWithoutTax": 12489
+    },
+    {
+      "marca": "UAILEE",
+      "codigo": "UAILEE 2014",
+      "nombre": "UAILEE 2014",
+      "precioRaw": "$14.939,00",
+      "costWithoutTax": 14939
+    },
+    {
+      "marca": "UAILEE",
+      "codigo": "UAILEE 2015",
+      "nombre": "UAILEE 2015",
+      "precioRaw": "$10.749,00",
+      "costWithoutTax": 10749
+    },
+    {
+      "marca": "UAILEE",
+      "codigo": "UAILEE 3001",
+      "nombre": "UAILEE 3001",
+      "precioRaw": "$12.804,00",
+      "costWithoutTax": 12804
+    },
+    {
+      "marca": "UAILEE",
+      "codigo": "UAILEE 4001",
+      "nombre": "UAILEE 4001",
+      "precioRaw": "$8.694,00",
+      "costWithoutTax": 8694
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 3021P",
+      "nombre": "VINTAGE 3021P",
+      "precioRaw": "$8.570,00",
+      "costWithoutTax": 8570
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 3071E",
+      "nombre": "VINTAGE 3071E",
+      "precioRaw": "$10.067,00",
+      "costWithoutTax": 10067
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 3071P",
+      "nombre": "VINTAGE 3071P",
+      "precioRaw": "$7.238,00",
+      "costWithoutTax": 7238
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 3074E",
+      "nombre": "VINTAGE 3074E",
+      "precioRaw": "$8.320,00",
+      "costWithoutTax": 8320
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 3074P",
+      "nombre": "VINTAGE 3074P",
+      "precioRaw": "$6.989,00",
+      "costWithoutTax": 6989
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4021P",
+      "nombre": "VINTAGE 4021P",
+      "precioRaw": "$8.320,00",
+      "costWithoutTax": 8320
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4071E",
+      "nombre": "VINTAGE 4071E",
+      "precioRaw": "$9.901,00",
+      "costWithoutTax": 9901
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4071P",
+      "nombre": "VINTAGE 4071P",
+      "precioRaw": "$6.989,00",
+      "costWithoutTax": 6989
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4073E",
+      "nombre": "VINTAGE 4073E",
+      "precioRaw": "$8.403,00",
+      "costWithoutTax": 8403
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4073P",
+      "nombre": "VINTAGE 4073P",
+      "precioRaw": "$6.739,00",
+      "costWithoutTax": 6739
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4074E",
+      "nombre": "VINTAGE 4074E",
+      "precioRaw": "$7.821,00",
+      "costWithoutTax": 7821
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4074P",
+      "nombre": "VINTAGE 4074P",
+      "precioRaw": "$6.240,00",
+      "costWithoutTax": 6240
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4080P",
+      "nombre": "VINTAGE 4080P",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4084P",
+      "nombre": "VINTAGE 4084P",
+      "precioRaw": "$7.405,00",
+      "costWithoutTax": 7405
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4421P",
+      "nombre": "VINTAGE 4421P",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4471P",
+      "nombre": "VINTAGE 4471P",
+      "precioRaw": "$7.405,00",
+      "costWithoutTax": 7405
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4473P",
+      "nombre": "VINTAGE 4473P",
+      "precioRaw": "$7.155,00",
+      "costWithoutTax": 7155
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4474P",
+      "nombre": "VINTAGE 4474P",
+      "precioRaw": "$7.072,00",
+      "costWithoutTax": 7072
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4480P",
+      "nombre": "VINTAGE 4480P",
+      "precioRaw": "$7.322,00",
+      "costWithoutTax": 7322
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 4481",
+      "nombre": "VINTAGE 4481",
+      "precioRaw": "$9.734,00",
+      "costWithoutTax": 9734
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 5021P",
+      "nombre": "VINTAGE 5021P",
+      "precioRaw": "$8.237,00",
+      "costWithoutTax": 8237
+    },
+    {
+      "marca": "Vintage",
+      "codigo": "VINTAGE 5071P",
+      "nombre": "VINTAGE 5071P",
+      "precioRaw": "$7.405,00",
+      "costWithoutTax": 7405
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 10",
+      "nombre": "YEWEL 10",
+      "precioRaw": "$5.658,00",
+      "costWithoutTax": 5658
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 12",
+      "nombre": "YEWEL 12",
+      "precioRaw": "$5.658,00",
+      "costWithoutTax": 5658
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 15",
+      "nombre": "YEWEL 15",
+      "precioRaw": "$5.491,00",
+      "costWithoutTax": 5491
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 18N",
+      "nombre": "YEWEL 18N",
+      "precioRaw": "$5.741,00",
+      "costWithoutTax": 5741
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "Yewel 200",
+      "nombre": "Yewel 200 Corpiño Microfibra sin Aro",
+      "precioRaw": "$8.736,00",
+      "costWithoutTax": 8736
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 20EN",
+      "nombre": "YEWEL 20EN",
+      "precioRaw": "$6.406,00",
+      "costWithoutTax": 6406
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 21EN",
+      "nombre": "YEWEL 21EN",
+      "precioRaw": "$6.406,00",
+      "costWithoutTax": 6406
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 22EN",
+      "nombre": "YEWEL 22EN",
+      "precioRaw": "$6.406,00",
+      "costWithoutTax": 6406
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "Yewel 300",
+      "nombre": "Yewel 300",
+      "precioRaw": "$9.069,00",
+      "costWithoutTax": 9069
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "Yewel 4050",
+      "nombre": "Yewel 4050 Conjunto Taza Soft con Puntilla con Less",
+      "precioRaw": "$11.981,00",
+      "costWithoutTax": 11981
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 4081",
+      "nombre": "YEWEL 4081",
+      "precioRaw": "$10.982,00",
+      "costWithoutTax": 10982
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "Yewel 500",
+      "nombre": "Yewel 500 Corpiño Reductor Puntilla",
+      "precioRaw": "$9.651,00",
+      "costWithoutTax": 9651
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 600",
+      "nombre": "YEWEL 600",
+      "precioRaw": "$9.402,00",
+      "costWithoutTax": 9402
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 6000",
+      "nombre": "YEWEL 6000",
+      "precioRaw": "$14.477,00",
+      "costWithoutTax": 14477
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 6005",
+      "nombre": "YEWEL 6005",
+      "precioRaw": "$14.477,00",
+      "costWithoutTax": 14477
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 6010",
+      "nombre": "YEWEL 6010",
+      "precioRaw": "$9.984,00",
+      "costWithoutTax": 9984
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "Yewel 6040",
+      "nombre": "Yewel 6040 Conjunto de Aro Puntilla y Less",
+      "precioRaw": "$10.150,00",
+      "costWithoutTax": 10150
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "Yewel 6050",
+      "nombre": "Yewel 6050",
+      "precioRaw": "$10.733,00",
+      "costWithoutTax": 10733
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 9",
+      "nombre": "YEWEL 9",
+      "precioRaw": "$5.990,00",
+      "costWithoutTax": 5990
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "Yewel 6050",
+      "nombre": "Yewel 6050",
+      "precioRaw": "$10.733,00",
+      "costWithoutTax": 10733
+    },
+    {
+      "marca": "Yewel",
+      "codigo": "YEWEL 9",
+      "nombre": "YEWEL 9",
+      "precioRaw": "$5.990,00",
+      "costWithoutTax": 5990
+    }
+  ]
+}

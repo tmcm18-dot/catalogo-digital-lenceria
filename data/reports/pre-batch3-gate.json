@@ -1,0 +1,16 @@
+{
+  "pausedBeforeBatch": 3,
+  "productsCount": 64,
+  "pricing": {
+    "taxPercentage": 21,
+    "commercialMargin": 70,
+    "calculated": 54,
+    "pending": 10,
+    "promotions": false
+  },
+  "gitInstalled": false,
+  "vercelProduction": false,
+  "buildOk": true,
+  "testsOk": true,
+  "nextAllowedStep": "Install Git → confirm GitHub remote → first commit → Vercel Preview only"
+}

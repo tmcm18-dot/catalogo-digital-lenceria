@@ -1,0 +1,37 @@
+[
+  {
+    "id": "corseteria",
+    "label": "Corsetería",
+    "pageRanges": [
+      {
+        "from": 4,
+        "to": 171
+      }
+    ]
+  },
+  {
+    "id": "lenceria",
+    "label": "Lencería",
+    "pageRanges": []
+  },
+  {
+    "id": "sport",
+    "label": "Sport",
+    "pageRanges": []
+  },
+  {
+    "id": "ninos",
+    "label": "Niños",
+    "pageRanges": []
+  },
+  {
+    "id": "hombres",
+    "label": "Hombres",
+    "pageRanges": []
+  },
+  {
+    "id": "sin-clasificar",
+    "label": "Sin clasificar",
+    "pageRanges": []
+  }
+]

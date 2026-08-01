@@ -1,0 +1,79 @@
+{
+  "batch": "PDF pages 1-20 (paused before batch 3)",
+  "verifiedAt": "2026-07-31",
+  "updatedAt": "2026-07-31",
+  "productsLoaded": 64,
+  "approvedCorrectionsApplied": [
+    "kaury-8248/8244 image → page-004.png (verified visually)",
+    "kaury-8244 sizeComponents corpiño 85-100 + bombacha Único",
+    "avril-morena 1001/1004/1016/6000 talles y colores literales pág. 20",
+    "PACK Xn removido de colors; conservado en packPresentation"
+  ],
+  "findings": [
+    {
+      "severity": "resolved",
+      "id": "IMG-OFFSET-8248-8244",
+      "summary": "Imagen Kaury 8248/8244 corregida a page-004.png",
+      "detail": "Verificado visualmente: página impresa 4 contiene 8248 (arriba) y 8244 (abajo). No se aplicó desplazamiento global.",
+      "action": "Hecho. verified=true solo en estos dos productos."
+    },
+    {
+      "severity": "resolved",
+      "id": "KAURY-8244-SIZE-PARSE",
+      "summary": "8244 talles por componente",
+      "detail": "Modelo ampliado con sizeComponents: Corpiño 85/90/95/100; Bombacha Único.",
+      "action": "Hecho."
+    },
+    {
+      "severity": "resolved",
+      "id": "AVRIL-MISSING-SIZES-COLORS",
+      "summary": "Avril Morena talles/colores página 20",
+      "detail": "1001: 85-100, Blanco/Negro/Rosa Vintage. 1004: 85-100, Blanco/Negro. 1016: 85-100, Blanco/Negro/Rojo. 6000: 85-100, Blanco/Negro/Rojo.",
+      "action": "Hecho."
+    },
+    {
+      "severity": "resolved",
+      "id": "COLOR-PACK-NOISE",
+      "summary": "PACK Xn fuera de colors",
+      "detail": "Campo packPresentation conserva PACK X2/X3. colors sin tokens PACK.",
+      "action": "Hecho."
+    },
+    {
+      "severity": "info",
+      "id": "PENDING-PRICE-CASES",
+      "summary": "10 casos de precio sin confirmar",
+      "detail": "153, 135, 115, 137, 131, 142, 101, 150, 152, 102 siguen en Consultar precio / pending-manual-cases.json.",
+      "action": "Mantener."
+    },
+    {
+      "severity": "info",
+      "id": "IMG-OTHER-EARLY-PAGES",
+      "summary": "Otros productos Kaury tempranos no reasignados",
+      "detail": "Solo 8248 y 8244 fueron corregidos. Resto sin desplazamiento global automático.",
+      "action": "Revisión caso a caso en el futuro si hace falta."
+    }
+  ],
+  "okSamples": [
+    {
+      "pagePrinted": 4,
+      "pdfFile": "page-004.png",
+      "codes": ["8248", "8244"],
+      "brand": "Kaury",
+      "note": "Imagen corregida y verificada. 8244 con sizeComponents."
+    },
+    {
+      "pagePrinted": 12,
+      "pdfFile": "page-012.png",
+      "codes": ["153", "163", "155"],
+      "brand": "Kaury",
+      "note": "Correspondencia visual OK. 153 sin precio en lista."
+    },
+    {
+      "pagePrinted": 20,
+      "pdfFile": "page-020.png",
+      "codes": ["1016", "1001", "1004", "6000"],
+      "brand": "Avril Morena",
+      "note": "Talles y colores completados desde página impresa."
+    }
+  ]
+}

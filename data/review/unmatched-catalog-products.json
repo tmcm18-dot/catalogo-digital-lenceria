@@ -1,0 +1,176 @@
+[
+  {
+    "brandOriginal": "Kaury",
+    "codeOriginal": "153",
+    "description": "Pack x2 Cola less de tul y microfibra",
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Rosa vintage",
+      "Gris humo",
+      "Negro"
+    ],
+    "catalogPage": 12,
+    "pdfPage": 12,
+    "raw": "153 Pack x2 Cola less de tul y microfibra. T: único. C: Blanco - Rosa vintage / Gris humo - Negro",
+    "matchStatus": "not-found"
+  },
+  {
+    "brandOriginal": "Kaury",
+    "codeOriginal": "135",
+    "description": "Pack x3 Cola less regulable de microfibra estampada",
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Rosa",
+      "Verde PACK X3"
+    ],
+    "catalogPage": 13,
+    "pdfPage": 13,
+    "raw": "135 Pack x3 Cola less regulable de microfibra estampada. T: único. C: Blanco - Rosa - Verde PACK X3",
+    "matchStatus": "not-found"
+  },
+  {
+    "brandOriginal": "Kaury",
+    "codeOriginal": "101",
+    "description": "Pack x3 Cola less regulable de microfibra lisa y estampada",
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Wild flower",
+      "Blanco",
+      "Negro. PACK X3"
+    ],
+    "catalogPage": 13,
+    "pdfPage": 13,
+    "raw": "101 Pack x3 Cola less regulable de microfibra lisa y estampada. T: único. C: Wild flower - Blanco - Negro. PACK X3",
+    "matchStatus": "ambiguous"
+  },
+  {
+    "brandOriginal": "Kaury",
+    "codeOriginal": "137",
+    "description": "Pack x3 Micro cola less de microfibra, con elástico personalizado",
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Amarillo flúo",
+      "Fucsia flúo",
+      "Negro",
+      "Fresa",
+      "Gris humo. PACK X3"
+    ],
+    "catalogPage": 14,
+    "pdfPage": 14,
+    "raw": "137 Pack x3 Micro cola less de microfibra, con elástico personalizado. T: único. C: Blanco - Amarillo flúo - Fucsia flúo / Negro - Fresa - Gris humo. PACK X3 14",
+    "matchStatus": "not-found"
+  },
+  {
+    "brandOriginal": "Kaury",
+    "codeOriginal": "115",
+    "description": "Pack x3 Vedetina de morley, con elástico personalizado",
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage PACK X3"
+    ],
+    "catalogPage": 14,
+    "pdfPage": 14,
+    "raw": "115 Pack x3 Vedetina de morley, con elástico personalizado. T: único. C: Blanco - Negro - Rosa vintage PACK X3",
+    "matchStatus": "not-found"
+  },
+  {
+    "brandOriginal": "Kaury",
+    "codeOriginal": "150",
+    "description": "Pack x3 Cola less de algodón y puntilla",
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "catalogPage": 14,
+    "pdfPage": 14,
+    "raw": "150 Pack x3 Cola less de algodón y puntilla. T: único. C: Blanco - Negro - Rosa vintage.",
+    "matchStatus": "ambiguous"
+  },
+  {
+    "brandOriginal": "Kaury",
+    "codeOriginal": "152",
+    "description": "Pack x3 Cola less de morley, con elástico personalizado",
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Gris humo",
+      "Negro"
+    ],
+    "catalogPage": 15,
+    "pdfPage": 15,
+    "raw": "152 Pack x3 Cola less de morley, con elástico personalizado. T: único. C: Blanco - Gris humo - Negro",
+    "matchStatus": "probable"
+  },
+  {
+    "brandOriginal": "Kaury",
+    "codeOriginal": "102",
+    "description": "Pack x3 Cola less regulable de algodón flúo",
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Amarillo",
+      "Fucsia",
+      "Naranja. PACK X3"
+    ],
+    "catalogPage": 16,
+    "pdfPage": 16,
+    "raw": "102 Pack x3 Cola less regulable de algodón flúo. T: único. C: Amarillo - Fucsia - Naranja. PACK X3",
+    "matchStatus": "ambiguous"
+  },
+  {
+    "brandOriginal": "Kaury",
+    "codeOriginal": "131",
+    "description": "Pack x3 Vedetina de algodón, con elástico personalizado",
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Negro",
+      "Rosa vintage"
+    ],
+    "catalogPage": 18,
+    "pdfPage": 18,
+    "raw": "131 Pack x3 Vedetina de algodón, con elástico personalizado. T: único. C: Blanco - Negro - Rosa vintage",
+    "matchStatus": "not-found"
+  },
+  {
+    "brandOriginal": "Kaury",
+    "codeOriginal": "142",
+    "description": "Pack x3 Micro cola less de algodón estampado",
+    "sizes": [
+      "Único"
+    ],
+    "colors": [
+      "Blanco",
+      "Gris melange",
+      "Nude PACK X3"
+    ],
+    "catalogPage": 19,
+    "pdfPage": 19,
+    "raw": "142 Pack x3 Micro cola less de algodón estampado. T: único. C: Blanco - Gris melange - Nude PACK X3",
+    "matchStatus": "not-found"
+  }
+]

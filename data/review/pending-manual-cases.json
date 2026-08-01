@@ -1,0 +1,105 @@
+{
+  "reviewedAt": "2026-07-31",
+  "policy": "No confirmar por aproximación. Sin costo Kaury en lista = pending. Hits de otras marcas = ambiguous/probable sin precio.",
+  "cases": [
+    {
+      "code": "153",
+      "brandCatalog": "Kaury",
+      "status": "pending-manual",
+      "matchingStatus": "not-found",
+      "priceListKaury": "NONE",
+      "otherBrandHits": "ninguno exacto por código normalizado Kaury",
+      "decision": "Mantener visible con Consultar precio. No asignar precio de otra marca.",
+      "page": 12
+    },
+    {
+      "code": "135",
+      "brandCatalog": "Kaury",
+      "status": "pending-manual",
+      "matchingStatus": "not-found",
+      "priceListKaury": "NONE",
+      "decision": "Mantener visible con Consultar precio.",
+      "page": 13
+    },
+    {
+      "code": "115",
+      "brandCatalog": "Kaury",
+      "status": "pending-manual",
+      "matchingStatus": "not-found",
+      "priceListKaury": "NONE",
+      "otherBrandHits": ["LARA TEENS 4115", "MELIFERA 3115"],
+      "decision": "NO usar precios de Lara/Melifera. Revisar si existe alias o código compuesto en lista.",
+      "page": 14
+    },
+    {
+      "code": "137",
+      "brandCatalog": "Kaury",
+      "status": "pending-manual",
+      "matchingStatus": "not-found",
+      "priceListKaury": "NONE",
+      "otherBrandHits": ["MK 10137", "MK 11137", "MK 12137"],
+      "decision": "NO cruzar con Marcela Koury. Pendiente revisión manual de lista.",
+      "page": 14
+    },
+    {
+      "code": "131",
+      "brandCatalog": "Kaury",
+      "status": "pending-manual",
+      "matchingStatus": "not-found",
+      "priceListKaury": "NONE",
+      "otherBrandHits": ["ACROBATA 5131"],
+      "decision": "NO cruzar con Acróbata. Pendiente.",
+      "page": 18
+    },
+    {
+      "code": "142",
+      "brandCatalog": "Kaury",
+      "status": "pending-manual",
+      "matchingStatus": "not-found",
+      "priceListKaury": "NONE",
+      "otherBrandHits": ["MK 1142"],
+      "decision": "NO cruzar con Marcela Koury. Pendiente.",
+      "page": 19
+    },
+    {
+      "code": "101",
+      "brandCatalog": "Kaury",
+      "status": "pending-manual",
+      "matchingStatus": "ambiguous",
+      "priceListKaury": "NONE",
+      "otherBrandHits": ["CHILL OUT 101", "MAXIMA 101"],
+      "decision": "Ambiguo. Sin fila Kaury. No confirmar precio.",
+      "page": 13
+    },
+    {
+      "code": "150",
+      "brandCatalog": "Kaury",
+      "status": "pending-manual",
+      "matchingStatus": "ambiguous",
+      "priceListKaury": "NONE",
+      "otherBrandHits": ["MAIA 150", "MAXIMA 150"],
+      "decision": "Ambiguo. No confirmar.",
+      "page": 14
+    },
+    {
+      "code": "152",
+      "brandCatalog": "Kaury",
+      "status": "pending-manual",
+      "matchingStatus": "probable",
+      "priceListKaury": "NONE",
+      "otherBrandHits": ["MAXIMA 152"],
+      "decision": "Probable hacia Maxima — NO confirmar. Requiere revisión humana.",
+      "page": 15
+    },
+    {
+      "code": "102",
+      "brandCatalog": "Kaury",
+      "status": "pending-manual",
+      "matchingStatus": "ambiguous",
+      "priceListKaury": "Kaury 102CLASICO / Kaury 8102 (no es 102 puro)",
+      "otherBrandHits": ["MAREY 102", "MAXIMA 102"],
+      "decision": "No equivaler 102 a 102CLASICO ni 8102 por aproximación. Pendiente.",
+      "page": 16
+    }
+  ]
+}

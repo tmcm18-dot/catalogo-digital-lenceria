@@ -1,0 +1,40 @@
+{
+  "batch": {
+    "from": 11,
+    "to": 20
+  },
+  "pagesProcessed": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "productsFound": 39,
+  "productsIntegrated": 64,
+  "stats": {
+    "exact": 29,
+    "normalized": 0,
+    "probable": 1,
+    "ambiguous": 3,
+    "notFound": 6,
+    "withoutPrice": 6,
+    "withoutVerifiedImage": 39
+  },
+  "renderedPages": 10,
+  "timestamp": "2026-07-31T15:53:56.893Z",
+  "nextBatch": {
+    "from": 21,
+    "to": 30
+  },
+  "notes": [
+    "Lote páginas PDF 11-20 (Kaury / Corsetería).",
+    "Imágenes: páginas completas oficiales; recorte por producto pendiente de verificación visual.",
+    "Precios de venta pendientes (IVA/margen no definidos)."
+  ]
+}

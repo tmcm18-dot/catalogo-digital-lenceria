@@ -1,0 +1,9 @@
+{
+  "taxPercentage": 21,
+  "commercialMargin": 70,
+  "updatedAt": "2026-07-31",
+  "formula": "costoSinIVA * (1 + IVA/100) * (1 + margen/100)",
+  "formulaExample": "costoSinIVA × 1,21 × 1,70",
+  "promotionalPriceEnabled": false,
+  "note": "Redondear solo al mostrar. Conservar costWithoutTax original. No promociones automáticas."
+}
